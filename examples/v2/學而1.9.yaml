@@ -14,11 +14,11 @@ slides:
         en: "“Obtain mindful attention in taking care of parents in old age and performing their funeral rites cautiously. Remember the ancestors through sincere sacrificial ceremonies."
       - zh: "民德歸厚矣。」"
         py: "mín dé guī hòu yǐ"
-        en: "Then, people’s virtue will resume its original sound and thickness.”"
+        en: "Then, people’s virtue will resume its original sound (soundness) and thickness.”"
 
   - type: vocab
     tag: "學而 1.9 · Analects 1.9"
     words:
-      - { zh: "慎", py: "shèn", en: "careful, attentive" }
-      - { zh: "追", py: "zhuī", en: "to trace back, to honor" }
+      - { zh: "慎", py: "shèn", en: "mindful, cautious" }
+      - { zh: "追遠", py: "zhuī yuǎn", en: "remember the ancestors sincerely" }
       - { zh: "德", py: "dé", en: "virtue" }
