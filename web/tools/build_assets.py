@@ -7,8 +7,7 @@ build_assets.py — 從論語原始素材重新產生網頁的資料與字型
   web/data/chapters.json      各章內容（由 YAML 轉成 JSON）
   web/data/index.json         篇名表、章節順序、每章的狀態與第一句（目錄頁用）
   web/data/readings.json      每個字可用的破音字讀音（給讀音選單用）
-  web/data/pptx.json          事先產生好的 PPT 清單（本機為空；CI 產生 PPT 後覆蓋，不進 git）
-  web/assets/bpmf-subset.woff2  只含用到的字的精簡字型（原字型 17MB → 約 100KB）
+  web/assets/bpmf-subset.woff2  只含用到的字的精簡字型（原字型 17MB）
 
 同一份輸入每次產生的檔案都完全相同（不含時間戳、不依賴執行順序），
 所以 git diff 只會出現真正的內容變化。
@@ -124,8 +123,6 @@ def build_data(yaml_dir, out_dir):
     write_json(os.path.join(data_dir, "chapters.json"), chapters, indent=1)
     write_json(os.path.join(data_dir, "index.json"),
                {"books": books, "chapters": list(chapters), "meta": meta}, indent=1)
-    # 事先產生好的 PPT 清單：CI 的 export_all_pptx.js 會覆蓋；本機先放空清單（網頁改在瀏覽器即時產生）
-    write_json(os.path.join(data_dir, "pptx.json"), {})
     reviewed = sum(1 for v in meta.values() if v["status"] == "reviewed")
     print(f"✅ data：{len(chapters)} 章（已校對 {reviewed}）、{len(chars)} 個字、{len(books)} 篇")
     return chapters, chars

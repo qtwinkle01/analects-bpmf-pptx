@@ -6,6 +6,7 @@
  *   {t:'rect',  x,y,w,h, fill?, line?, radius?}
  *   {t:'image', canvas, x,y,w,h}
  *   {t:'text',  text, x,y,w,h, size(pt), color, align, bold?, italic?, valign?, cjk?, warn?}
+ * 課文的 op 另有 seg：屬於這一頁的第幾句（說話者也算一句），給朗讀標示位置用
  */
 (function (global) {
   'use strict';
@@ -112,14 +113,15 @@
 
     const layoutBody = (k) => {
       const body = [];
-      let y = CONTENT_TOP, bottom = y, b;
+      let y = CONTENT_TOP, bottom = y, b, seg = 0;
+      const mark = () => { for (const op of body) if (op.seg == null) op.seg = seg; seg++; };
       if (cfg.speaker) {
         b = block(renderer, body, cfg.speaker.zh, cfg.speaker.py || '', cfg.speaker.en || '', y, 84, compact, k);
-        y = b.next; bottom = b.bottom;
+        y = b.next; bottom = b.bottom; mark();
       }
       for (const ln of lines) {
         b = block(renderer, body, ln.zh, ln.py || '', ln.en || '', y, 100, compact, k);
-        y = b.next; bottom = b.bottom;
+        y = b.next; bottom = b.bottom; mark();
       }
       return { body, bottom };
     };

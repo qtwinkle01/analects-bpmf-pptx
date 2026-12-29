@@ -34,10 +34,12 @@
 
 - **目錄**：20 篇都列出來，還沒有資料的篇顯示「尚未建立」；可以搜尋原文或英文（例如「巧言令色」、「gentleman」）。
 - **已校對／未校對**：每章依 YAML 的 `status` 標示；兩種都可以預覽、下載。
-- **下載 PPT**：沒有修改過的章與整篇，直接下載部署時預先產生好的檔案；有修改過的，在瀏覽器裡即時產生（內容是老師自己的版本）。
+- **下載 PPT**：按下時才在瀏覽器裡產生，沒有預先做好的檔案（每章約 1MB，全書 512 章加上整篇合輯估計接近 1GB，也就是 GitHub Pages 單一網站的上限）。電腦上單章約 1 秒，80 頁的整篇約 5 秒，按鈕上會顯示進度。有修改過的章，下載的是老師自己的版本。
 - **在網頁上修改**：用與開發者版相同的編輯器改讀音、拼音、英文、原文與分頁，改完按「下載 PPT」。
   修改自動存在**這台電腦的瀏覽器**裡，不會動到正式資料；官方版本之後更新時會提醒。
   編輯頁上方有「還原成官方版本」「下載我的版本」（備份成 YAML）「匯入我的版本」（換電腦或清除瀏覽資料後載回來）；手機上收在「⋯ 更多」裡。
+- **朗讀（試用）**：只有學而 1.1～1.3，網址帶 `?audio=trial` 才會出現（例如 `/?audio=trial#/1/1`；本機預覽不用帶）。點句播放、標示目前這句、單句重複、中文／英文／中英對照、調語速。
+  聲音是 Windows 內建語音，不會照 YAML 指定的破音字讀音唸。在網頁上修改過的章不提供朗讀。
 - **中文／English 介面**：第一次依瀏覽器語言自動選，之後記住選擇。
 - **手機、平板**：版面自動調整；編輯頁用「編輯／預覽」分頁切換。
 
@@ -81,7 +83,7 @@
 | `data/index.json` | 篇名表、章節順序、每章的篇號、章號、狀態與第一句（中、英） |
 | `data/readings.json` | 每個字字型裡可選的破音字讀音 |
 | `assets/bpmf-subset.woff2` | 只含用到的字的精簡注音字型 |
-| `data/pptx.json`、`pptx/` | 部署時預先產生的 PPT 與清單（不進 git；本機跑 `build_assets.py` 只會放一份空清單） |
+| `audio/*.wav`、`audio/index.json` | 朗讀試用音檔（每章一檔，前半中文、後半英文）與每句的起訖秒數，由 `tools/build_audio.py` 產生 |
 
 `data/` 與 `assets/` 由 `tools/build_assets.py` 產生，同一份輸入每次產生的檔案都完全相同。改完 YAML 後重跑：
 
@@ -98,11 +100,11 @@ python web/tools/build_assets.py
 
 注音之所以能正確顯示，靠的是 **BPMFVs 注音字型**（字形內含注音），三個關鍵：
 
-1. **精簡字型**：用 `fonttools` 把 17MB 的原字型瘦身成只含論語用得到的字（WOFF2 約 100KB），瀏覽器用 `@font-face` 載入。
+1. **精簡字型**：用 `fonttools` 把 17MB 的原字型瘦身成只含論語用得到的字（學而、為政兩篇的 WOFF2 約 160KB），瀏覽器用 `@font-face` 載入。
 2. **破音字 = IVS 異體字選擇子**：字型用 Unicode 變體選擇子切換讀音。`[乘:1]` 就是在「乘」後面接 `U+E01E1`，canvas 直接畫就能顯示 ㄕㄥˋ。字型沒收的讀音（如 ㄉㄠˇ）則手動合成注音。
 3. **PPTX 由 [PptxGenJS](https://gitbrent.github.io/PptxGenJS/) 在瀏覽器組出**：注音渲染成圖片嵌入（匯出時固定 3 倍解析度），拼音／英文則是真正的文字方塊。
 
-`js/layout.js` 是版面計算，預覽（`preview.js`）、下載（`pptx.js`）與部署時預先產生 PPT 都用同一份繪圖指令，確保結果一致。
+`js/layout.js` 是版面計算，預覽（`preview.js`）與下載（`pptx.js`）都用同一份繪圖指令，確保結果一致。
 
 ---
 
@@ -124,14 +126,12 @@ CI/CD 設定在 `.github/workflows/deploy-web.yml`。
 | 重建資產 | 跑 `build_assets.py`，從 `examples/v2/*.yaml` 與完整字型重新產生 `data/*.json` 與精簡字型 |
 | 版面檢查 | 跑 `check_layout.js`，有錯就擋下部署（見下） |
 | 讀音檢查 | 跑 `check_readings.py`，注音與拼音不是同一個讀音就擋下部署（見下） |
-| 預先產生 PPT | 安裝 Playwright 與 Carlito 字型（字寬與 Calibri 相同），用無頭 Chromium 跑 `export_all_pptx.js`：呼叫網頁本身的排版程式，產生每章與整篇的 PPT 到 `pptx/` |
-| 檔案齊全檢查 | 確認 HTML／JS／字型／JSON／PPT 都在且非空 |
+| 下載 PPT 檢查 | 安裝 Playwright，用無頭 Chromium 跑 `check_pptx.js`：實際下載頁數最多的一章，不是有效的 PPTX 或頁數不對就擋下部署 |
+| 檔案齊全檢查 | 確認 HTML／JS／字型／JSON 都在且非空 |
 | 加上版本號 | 把 `index.html`、`edit.html`、`styles.css` 裡的 `__BUILD__` 換成 commit 編號，所有檔案網址變成 `?v=xxxxxxx`，瀏覽器每次部署都會抓新檔 |
 | 部署 | 上傳 `web/`（不含 `tools/`）到 GitHub Pages |
 
 Pull request 只會跑檢查、不會部署。
-
-每章 PPT 約 1MB（主要是 3 倍解析度的注音圖），整篇合輯約為各章總和。GitHub Pages 單一網站的容量上限是 1GB，章節大量增加時要留意部署大小（workflow 的「檔案齊全檢查」會印出網站大小）。
 
 ### 自動檢查（check_layout.js）
 
@@ -192,13 +192,11 @@ python web/tools/check_readings.py examples/v2/學而1.8.yaml
 ### 本機預覽
 
 ```bash
-cd web
-python -m http.server 8000
+python web/tools/serve.py
 ```
 
 瀏覽器開 `http://localhost:8000`（老師版）或 `http://localhost:8000/edit.html`（開發者版）。
 因為用到 `fetch` 載入 JSON 與字型，請用 http server 開，不要直接雙擊 index.html。
-本機沒有預先產生的 PPT 時，下載一律在瀏覽器裡即時產生，結果相同。
 
 ---
 
@@ -213,9 +211,10 @@ web/
 │   ├── i18n.js         # 介面文字（中文／English）
 │   ├── data.js         # 載入資料、篇章查詢、瀏覽器草稿
 │   ├── site.js         # 路由與各頁面（目錄、篇、章、編輯頁）
+│   ├── audio.js        # 朗讀播放列與點句播放（試用中，網址帶 ?audio=trial 才出現）
 │   ├── editor.js       # 編輯器（兩個入口共用）
 │   ├── render.js       # 注音 canvas 渲染（IVS + 手動合成）
-│   ├── layout.js       # 版面計算（預覽、下載、預先產生共用）
+│   ├── layout.js       # 版面計算（預覽、下載共用）
 │   ├── preview.js      # 畫到螢幕
 │   ├── pptx.js         # PptxGenJS 匯出（單章或整篇）
 │   ├── yaml.js         # 匯出／匯入與 examples/v2 相同格式的 YAML
@@ -224,12 +223,15 @@ web/
 │   └── vendor/js-yaml.min.js   # js-yaml 4.1.0（MIT，要匯入時才載入）
 ├── assets/bpmf-subset.woff2
 ├── data/{index,chapters,readings}.json
+├── audio/              # 朗讀試用音檔與時間點
 └── tools/
     ├── build_assets.py     # 從 YAML + 完整字型產生 data/ 與精簡字型
     ├── font_widths.py      # 匯出字寬表（給 check_layout.js）
     ├── check_layout.js     # 無瀏覽器版面／資料檢查（CI 用）
     ├── check_readings.py   # 注音與拼音是否一致（CI 用）
-    └── export_all_pptx.js  # 用無頭 Chromium 預先產生每章與整篇 PPT（CI 用）
+    ├── serve.py            # 本機預覽（支援音檔跳播）
+    ├── build_audio.py      # 產生朗讀試用音檔與每句時間點（需要 Windows 與 numpy）
+    └── check_pptx.js       # 用無頭 Chromium 實際下載一章 PPT（CI 用）
 .github/workflows/deploy-web.yml
 ```
 

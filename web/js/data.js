@@ -4,7 +4,6 @@
  *   data/index.json     篇名表 books、章節順序 chapters、每章 meta（篇號、章號、狀態、第一句）
  *   data/chapters.json  各章完整內容
  *   data/readings.json  破音字可選的讀音
- *   data/pptx.json      （CI 才有）事先產生好的 PPT 檔案清單；沒有時改在瀏覽器裡即時產生
  */
 (function (global) {
   'use strict';
@@ -20,20 +19,14 @@
     const [index, chapters, readings] = await Promise.all([
       get('data/index.json'), get('data/chapters.json'), get('data/readings.json'),
     ]);
-    let prebuilt = {};
-    try {
-      const r = await fetch(`data/pptx.json?v=${build}`);
-      if (r.ok) prebuilt = await r.json();
-    } catch (e) { /* 本機開發時沒有，改即時產生 */ }
-    return new Store(index, chapters, readings, prebuilt);
+    return new Store(index, chapters, readings);
   }
 
   class Store {
-    constructor(index, chapters, readings, prebuilt) {
+    constructor(index, chapters, readings) {
       this.books = index.books || [];
       this.chapters = chapters;
       this.readings = readings;
-      this.prebuilt = prebuilt || {};
       this.meta = index.meta || {};
       this.order = (index.chapters || []).filter((id) => chapters[id] && this.meta[id]);
       this.byBook = new Map();

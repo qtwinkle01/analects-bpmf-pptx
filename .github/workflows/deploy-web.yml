@@ -28,7 +28,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # ── 1. 從 examples/v2 重建資料與精簡字型、跑版面檢查、預先產生每章與整篇 PPT ──
+  # ── 1. 從 examples/v2 重建資料與精簡字型、跑版面、讀音與下載檢查 ──
   build:
     runs-on: ubuntu-latest
     steps:
@@ -61,34 +61,31 @@ jobs:
       - name: 讀音檢查（每個字的注音與拼音是否一致）
         run: python web/tools/check_readings.py --yaml-dir examples/v2 --font fonts/BpmfZihiKaiStd-Regular.ttf
 
-      # Carlito 與 Calibri 字寬相同：讓英文換行的預估跟 PowerPoint 實際顯示一致
-      - name: 安裝 Playwright 與 Carlito 字型（預先產生 PPT 用）
+      - name: 安裝 Playwright（下載檢查用）
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q fonts-crosextra-carlito
           mkdir -p "$RUNNER_TEMP/pw"
           cd "$RUNNER_TEMP/pw"
           npm init -y >/dev/null
           npm install --no-audit --no-fund playwright@1.48.2
           npx playwright install --with-deps chromium
 
-      # 用無頭瀏覽器跑網頁本身的排版程式，結果與老師在網頁上按「下載 PPT」相同
-      - name: 預先產生每章與整篇 PPT
+      # PPT 不預先產生（全書估計接近 GitHub Pages 的 1GB 上限），老師按下載時才在瀏覽器裡產生；
+      # 這裡用無頭瀏覽器實際下載一章，壞掉就擋下部署
+      - name: 下載 PPT 檢查
         run: |
           python -m http.server 8765 --directory web >/dev/null 2>&1 &
-          NODE_PATH="$RUNNER_TEMP/pw/node_modules" node web/tools/export_all_pptx.js http://127.0.0.1:8765/ web
+          NODE_PATH="$RUNNER_TEMP/pw/node_modules" node web/tools/check_pptx.js http://127.0.0.1:8765/
 
       - name: 確認網站檔案齊全
         run: |
           set -e
           for f in web/index.html web/edit.html web/css/styles.css \
                    web/js/i18n.js web/js/render.js web/js/layout.js web/js/preview.js web/js/data.js \
-                   web/js/vocab.js web/js/yaml.js web/js/pptx.js web/js/editor.js web/js/site.js \
+                   web/js/vocab.js web/js/yaml.js web/js/pptx.js web/js/audio.js web/js/editor.js web/js/site.js \
                    web/js/pptxgen.bundle.js web/js/vendor/js-yaml.min.js web/assets/bpmf-subset.woff2 \
-                   web/data/index.json web/data/chapters.json web/data/readings.json web/data/pptx.json; do
+                   web/data/index.json web/data/chapters.json web/data/readings.json; do
             [ -s "$f" ] || { echo "缺少或空白：$f"; exit 1; }
           done
-          ls web/pptx/*.pptx >/dev/null || { echo "沒有產生任何 PPT"; exit 1; }
           touch web/.nojekyll
           echo "網站大小：$(du -sh web | cut -f1)"
 

@@ -121,28 +121,23 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  /** 下載一章或整篇：沒有修改過、而且 CI 已經做好檔案 → 直接下載；否則在瀏覽器裡產生 */
-  async function downloadChapters(ids, filename, prebuiltKey, btnEl) {
-    const anyDraft = ids.some((id) => Drafts.differs(id, store));
-    if (!anyDraft && store.prebuilt[prebuiltKey]) {
-      const a = el('a');
-      a.href = `${store.prebuilt[prebuiltKey]}?v=${BUILD}`;
-      a.download = filename;
-      document.body.appendChild(a); a.click(); a.remove();
-      return;
-    }
-    const orig = btnEl ? btnEl.textContent : '';
-    if (btnEl) { btnEl.disabled = true; btnEl.textContent = t('generating'); }
+  /** 下載一章或整篇：一律在瀏覽器裡產生（有草稿用草稿，沒有用官方版本） */
+  async function downloadChapters(ids, filename, btnEl) {
+    const orig = btnEl.textContent;
+    btnEl.disabled = true;
+    btnEl.textContent = t('generating');
     try {
       await ensureRenderer();
       const parts = ids.map((id) => { const data = store.current(id); return { data, label: store.footerOf(id, data) }; });
-      await global.AnalectsPptx.download(parts, renderer, filename);
+      await global.AnalectsPptx.download(parts, renderer, filename,
+        (done, total) => { btnEl.textContent = `${t('generating')} ${done}/${total}`; });
       toast(t('downloaded', { f: filename }));
     } catch (e) {
       console.error(e);
       toast(t('genFail', { e: e.message }));
     } finally {
-      if (btnEl) { btnEl.disabled = false; btnEl.textContent = orig; }
+      btnEl.disabled = false;
+      btnEl.textContent = orig;
     }
   }
 
@@ -160,6 +155,55 @@
       } catch (e) { console.error('slide', i, e); }
       container.appendChild(canvas);
     });
+  }
+
+  // ---------- 朗讀 ----------
+  let player = null;
+  function stopAudio() {
+    if (player) player.destroy();
+    player = null;
+    document.body.classList.remove('has-audio');
+  }
+
+  /** 這一章有音檔時，在投影片上放可點的句子與播放列 */
+  async function attachAudio(main, pv, id) {
+    const seq = routeSeq;
+    const entry = (await global.AnalectsAudio.loadIndex(BUILD))[id];
+    if (!entry || seq !== routeSeq) return;
+    if (Drafts.differs(id, store)) {                     // 音檔唸的是官方版本，與修改過的內容對不上
+      main.insertBefore(el('p', 'muted', t('audioEdited')), pv);
+      return;
+    }
+    const regions = [];
+    const canvases = [...pv.querySelectorAll('canvas')];
+    store.official(id).slides.forEach((cfg, i) => {
+      const wrap = el('div', 'slide-wrap');
+      canvases[i].replaceWith(wrap);
+      wrap.appendChild(canvases[i]);
+      const ops = global.AnalectsLayout.buildSlideOps(cfg, renderer, { label: '', idx: 1, total: 1 }).filter((op) => op.seg != null);
+      const tops = [];
+      for (const op of ops) if (op.t === 'image') tops[op.seg] = op.y;
+      const last = Math.max(0, ...ops.map((op) => (op.t === 'image' ? op.y + op.h : op.y + (op.lines || 1) * op.size * global.AnalectsLayout.LINE_H / 72)));
+      const zh = [cfg.speaker, ...(cfg.lines || [])].filter(Boolean).map((x) => global.BpmfParse.parseZh(x.zh).map((u) => u.ch).join(''));
+      tops.forEach((top, k) => {
+        const r = el('button', 'say');
+        r.type = 'button';
+        r.setAttribute('aria-label', t('audioSay', { s: zh[k] }));
+        const bottom = k + 1 < tops.length ? tops[k + 1] : last + 0.05;
+        r.style.top = `${(top / global.AnalectsLayout.SLIDE_H) * 100}%`;
+        r.style.height = `${((bottom - top) / global.AnalectsLayout.SLIDE_H) * 100}%`;
+        wrap.appendChild(r);
+        regions.push(r);
+      });
+    });
+    if (regions.length !== entry.zh.length || regions.length !== entry.en.length) {
+      console.error(`${id}：課文 ${regions.length} 句，音檔 ${entry.zh.length} 句，請重跑 build_audio.py`);
+      regions.forEach((r) => r.remove());
+      return;
+    }
+    player = new global.AnalectsAudio.Player(entry, regions, BUILD, toast);
+    main.appendChild(player.bar);
+    document.body.classList.add('has-audio');
   }
 
   // ---------- 目錄 ----------
@@ -262,7 +306,7 @@
       acts.appendChild(link(t('edit'), hrefOf(id, false), 'btn btn-primary btn-sm'));
     } else {
       acts.appendChild(link(t('preview'), hrefOf(id, false), 'btn btn-ghost btn-sm'));
-      const dl = button(t('downloadPpt'), 'btn-primary btn-sm', () => downloadChapters([id], `${id}.pptx`, id, dl));
+      const dl = button(t('downloadPpt'), 'btn-primary btn-sm', () => downloadChapters([id], `${id}.pptx`, dl));
       acts.appendChild(dl);
     }
     side.appendChild(acts);
@@ -285,7 +329,7 @@
       const r = ids.filter((id) => store.status(id) === 'reviewed').length;
       const acts = el('div', 'head-acts');
       acts.appendChild(el('span', 'muted', t('reviewedOf', { r, n: ids.length })));
-      const dl = button(t('downloadBook'), 'btn-primary', () => downloadChapters(ids, `${b.zh}篇.pptx`, `book:${num}`, dl));
+      const dl = button(t('downloadBook'), 'btn-primary', () => downloadChapters(ids, `${b.zh}篇.pptx`, dl));
       acts.appendChild(dl);
       head.appendChild(acts);
     }
@@ -322,7 +366,7 @@
     if (m.first_en) h.appendChild(el('p', 'muted', m.first_en));
     head.appendChild(h);
     const acts = el('div', 'head-acts');
-    const dl = button(t('downloadPpt'), 'btn-primary', () => downloadChapters([id], `${id}.pptx`, id, dl));
+    const dl = button(t('downloadPpt'), 'btn-primary', () => downloadChapters([id], `${id}.pptx`, dl));
     acts.appendChild(dl);
     acts.appendChild(link(t('editOnWeb'), hrefOf(id, true), 'btn btn-ghost'));
     acts.appendChild(navPair(id, false));
@@ -345,6 +389,7 @@
     await ensureRenderer();
     if (seq !== routeSeq) return;                        // 使用者已經離開這一頁
     drawSlides(pv, id, store.current(id));
+    await attachAudio(main, pv, id);
   }
 
   // ---------- 編輯頁（開發者版 #/1/6、老師版 #/1/6/edit） ----------
@@ -563,6 +608,7 @@
   // ---------- 路由 ----------
   async function route() {
     routeSeq++;
+    stopAudio();
     flushDraft();
     if (ed.editor) ed.editor.close();
     ed.id = null; ed.data = null; ed.editor = null;
@@ -604,24 +650,10 @@
     route();
   }
 
-  // ---------- 給 CI 批次產生 PPT 用（只用官方版本，不讀草稿） ----------
+  // ---------- 給 CI 的下載檢查用（tools/check_pptx.js） ----------
   global.AnalectsApp = {
     ready,
     get store() { return store; },
-    ensureRenderer,
-    exportTargets() {
-      const list = store.order.map((id) => ({ key: id, file: `${id}.pptx`, ids: [id] }));
-      for (const b of store.books) {
-        const ids = store.chaptersOf(b.num);
-        if (ids.length) list.push({ key: `book:${b.num}`, file: `${b.zh}篇.pptx`, ids });
-      }
-      return list;
-    },
-    async buildBase64(ids) {
-      await ensureRenderer();
-      const parts = ids.map((id) => { const data = clone(store.official(id)); return { data, label: store.footerOf(id, data) }; });
-      return global.AnalectsPptx.toBase64(parts, renderer);
-    },
   };
 
   window.addEventListener('DOMContentLoaded', init);

@@ -46,8 +46,8 @@ python make_analects_deck.py --config examples/v2/學而1.1.yaml
 python make_analects_deck.py --config examples/v2/學而1.4.yaml --output 學而1.4.pptx
 ```
 
-`examples/v2/` 內含**學而篇全部 16 章**（學而1.1.yaml ～ 學而1.16.yaml），
-每章一檔：課文投影片（注音＋對齊拼音＋Legge 英譯）＋一頁重點生詞卡；
+`examples/v2/` 內含**學而篇 16 章**（學而1.1.yaml ～ 學而1.16.yaml）與**為政篇 24 章**（初稿，待校對），
+每章一檔：課文投影片（注音＋對齊拼音＋英譯）＋一頁重點生詞卡；
 檔名是「篇名＋篇號.章號」，篇名與篇號要和同資料夾的 `books.yaml`（二十篇篇名表）一致。
 另有 `examples/學而1.1-1.3_v2.yaml` 為含標題頁／介紹頁／結尾頁的合輯範例。
 
@@ -91,7 +91,7 @@ slides:
   # ── 課文投影片 ──
   - type: content
     tag: "學而 1.1 · Analects 1.1"        # 右上角章節標籤
-    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "The Master said," }   # 選填
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }   # 選填
     lines:
       - zh: "「學而時習之，"               # 中文（可含破音字語法）
         py: "xué ér shí xí zhī"           # 拼音：空格分隔，音節數＝漢字數（標點不算）
@@ -156,16 +156,16 @@ analects-bpmf-pptx/
 ├── fonts/
 │   └── BpmfZihiKaiStd-Regular.ttf   # BPMFVs 注音字型
 ├── examples/
-│   ├── v2/                      # ★ 學而篇全 16 章（v2 格式，每章一檔）
+│   ├── v2/                      # ★ 學而篇 16 章、為政篇 24 章（v2 格式，每章一檔）
 │   │   ├── books.yaml           # 二十篇篇名表（篇號、篇名、拼音、英文）
-│   │   ├── 學而1.1.yaml … 學而1.16.yaml
+│   │   ├── 學而1.1.yaml … 為政2.24.yaml
 │   ├── 學而1.1-1.3_v2.yaml      # v2 合輯範例（含標題／介紹／結尾頁）
 │   ├── 學而1.4.yaml             # v1 格式範例
 │   ├── 學而1.4_characters.yaml  # v1 逐字格式範例
 │   └── …
 ├── web/                         # 網站（老師版 index.html、開發者版 edit.html），見 web/README.md
 ├── .github/workflows/
-│   └── deploy-web.yml           # 網站自動檢查、產生 PPT、部署到 GitHub Pages
+│   └── deploy-web.yml           # 網站自動檢查、部署到 GitHub Pages
 └── README.md
 ```
 
