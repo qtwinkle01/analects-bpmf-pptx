@@ -165,6 +165,29 @@
     document.body.classList.remove('has-audio');
   }
 
+  /** 由一句的繪圖指令算出要標示的範圍（英吋）：整句 box、漢字＋拼音 zh、英文 en、每個漢字 chars */
+  function speechAreas(ops) {
+    const L = global.AnalectsLayout, PAD = 0.07;
+    const img = ops.find((op) => op.t === 'image');
+    const enOp = ops.find((op) => op.lines);
+    const inkBottom = (op) => op.y + ((op.lines || 1) * op.size * L.LINE_H) / 72;
+    const zhBottom = Math.max(img.y + img.h, ...ops.filter((op) => op.t === 'text' && op !== enOp).map(inkBottom));
+    const area = (x, y, right, bottom) => ({ x: x - PAD, y, w: right - x + PAD * 2, h: bottom - y });
+    const zh = area(img.x, img.y, img.x + img.w, zhBottom);
+    let en = null;
+    if (enOp) {
+      const ctx = renderer.mctx;
+      ctx.font = `${enOp.size}px ${L.LATIN_FONT}`;
+      const w = Math.max(...L.wrapLines(ctx, enOp.text, enOp.w * 72).map((ln) => ctx.measureText(ln).width)) / 72;
+      en = area(enOp.x, enOp.y, enOp.x + Math.min(w, enOp.w), inkBottom(enOp));
+    }
+    return {
+      zh, en,
+      chars: img.chars.map((c) => ({ x: c.x, y: zh.y, w: c.w, h: zh.h })),
+      box: { x: zh.x, y: zh.y, w: L.SLIDE_W - zh.x * 2, h: (en ? en.y + en.h : zhBottom) - zh.y },
+    };
+  }
+
   /** 這一章有音檔時，在投影片上放可點的句子與播放列 */
   async function attachAudio(main, pv, id) {
     const seq = routeSeq;
@@ -174,31 +197,30 @@
       main.insertBefore(el('p', 'muted', t('audioEdited')), pv);
       return;
     }
+    const L = global.AnalectsLayout;
     const regions = [];
     const canvases = [...pv.querySelectorAll('canvas')];
     store.official(id).slides.forEach((cfg, i) => {
       const wrap = el('div', 'slide-wrap');
       canvases[i].replaceWith(wrap);
       wrap.appendChild(canvases[i]);
-      const ops = global.AnalectsLayout.buildSlideOps(cfg, renderer, { label: '', idx: 1, total: 1 }).filter((op) => op.seg != null);
-      const tops = [];
-      for (const op of ops) if (op.t === 'image') tops[op.seg] = op.y;
-      const last = Math.max(0, ...ops.map((op) => (op.t === 'image' ? op.y + op.h : op.y + (op.lines || 1) * op.size * global.AnalectsLayout.LINE_H / 72)));
-      const zh = [cfg.speaker, ...(cfg.lines || [])].filter(Boolean).map((x) => global.BpmfParse.parseZh(x.zh).map((u) => u.ch).join(''));
-      tops.forEach((top, k) => {
-        const r = el('button', 'say');
-        r.type = 'button';
-        r.setAttribute('aria-label', t('audioSay', { s: zh[k] }));
-        const bottom = k + 1 < tops.length ? tops[k + 1] : last + 0.05;
-        r.style.top = `${(top / global.AnalectsLayout.SLIDE_H) * 100}%`;
-        r.style.height = `${((bottom - top) / global.AnalectsLayout.SLIDE_H) * 100}%`;
-        wrap.appendChild(r);
+      const segs = [];
+      for (const op of L.buildSlideOps(cfg, renderer, { label: '', idx: 1, total: 1 })) {
+        if (op.seg != null) (segs[op.seg] = segs[op.seg] || []).push(op);
+      }
+      const texts = [cfg.speaker, ...(cfg.lines || [])].filter(Boolean).map((x) => global.BpmfParse.parseZh(x.zh).map((u) => u.ch).join(''));
+      segs.forEach((ops, k) => {
+        const { box, zh, en, chars } = speechAreas(ops);
+        const r = global.AnalectsAudio.region(t('audioSay', { s: texts[k] }), box, zh, en, chars, L.SLIDE_W, L.SLIDE_H);
+        wrap.appendChild(r.el);
         regions.push(r);
       });
     });
-    if (regions.length !== entry.zh.length || regions.length !== entry.en.length) {
-      console.error(`${id}：課文 ${regions.length} 句，音檔 ${entry.zh.length} 句，請重跑 build_audio.py`);
-      regions.forEach((r) => r.remove());
+    const fits = ['zh', 'en', 'chars'].every((k) => entry[k].length === regions.length)
+      && regions.every((r, i) => r.count === entry.chars[i].length);
+    if (!fits) {
+      console.error(`${id}：音檔與課文的句數或字數不同，請重跑 build_audio.py`);
+      regions.forEach((r) => r.el.remove());
       return;
     }
     player = new global.AnalectsAudio.Player(entry, regions, BUILD, toast);

@@ -1,6 +1,6 @@
 /* audio.js — 朗讀：播放列、點句播放、標示目前唸到哪一句
  *
- * 每章一個音檔，前半整章中文、後半整章英文；audio/index.json 記每一句的起訖秒數
+ * 每章一個音檔，前半整章中文、後半整章英文；audio/index.json 記每一句的起訖秒數、每個漢字的開始秒數
  * （由 tools/build_audio.py 產生）。目前是試用版：本機，或網址帶 ?audio=trial 時才出現，
  * 例如 https://…/?audio=trial#/1/1
  */
@@ -41,7 +41,7 @@
   class Player {
     /**
      * entry：audio/index.json 裡這一章的資料
-     * regions：每一句在投影片上的可點區塊（順序與音檔的句子相同）
+     * regions：每一句在投影片上的可點區塊（順序與音檔的句子相同），由 region() 建立
      */
     constructor(entry, regions, build, onError) {
       this.entry = entry;
@@ -55,11 +55,11 @@
       this.audio.src = `audio/${entry.file}?v=${entry.hash || build}`;
       this.audio.addEventListener('timeupdate', () => this.tick());   // 分頁在背景時靠這個
       this.audio.addEventListener('ended', () => this.finish());
-      this.audio.addEventListener('play', () => { this.render(); this.loop(); });
-      this.audio.addEventListener('pause', () => this.render());
+      this.audio.addEventListener('play', () => { this.render(); this.watch(true); });
+      this.audio.addEventListener('pause', () => { this.watch(false); this.render(); });
       this.audio.addEventListener('error', () => this.onError(t('audioFail')));
       this.bar = this.buildBar();
-      regions.forEach((r, i) => r.addEventListener('click', () => this.playSentence(i)));
+      regions.forEach((r, i) => r.el.addEventListener('click', () => this.playSentence(i)));
       this.makeList();
       this.render();
     }
@@ -105,13 +105,28 @@
 
     setRate(r) { pref.rate = r; savePref(); this.audio.playbackRate = r; }
 
-    loop() {
-      if (this.audio.paused || this.dead) return;
-      this.tick();
-      requestAnimationFrame(() => this.loop());
+    /** 目前唸到這句的第幾個漢字；不在唸中文時是 -1 */
+    charNow() {
+      const c = this.cur, times = this.entry.chars && this.entry.chars[c.i], now = this.audio.currentTime;
+      if (!this.started || c.lang !== 'zh' || !times || now > c.e) return -1;
+      let k = -1;
+      while (k + 1 < times.length && times[k + 1] <= now + 0.02) k++;
+      return k;
+    }
+
+    /** 播放中每 30 毫秒對一次位置；不用 requestAnimationFrame，視窗被遮住時它會慢到每秒一兩次 */
+    watch(on) {
+      clearInterval(this.timer);
+      if (on) this.timer = setInterval(() => this.tick(), 30);
     }
 
     tick() {
+      if (this.dead) return;
+      this.advance();
+      this.regions[this.cur.i].char(this.charNow());
+    }
+
+    advance() {
       const a = this.audio, c = this.cur;
       if (a.paused || a.seeking || a.currentTime < c.e) return;
       const next = this.list[this.pos + 1], rested = a.currentTime >= c.e + REST;
@@ -185,10 +200,11 @@
       });
       this.count.textContent = `${this.cur.i + 1} / ${this.regions.length}`;
       const on = this.started ? this.cur.i : -1;
-      if (on === this.marked) return;
-      this.regions.forEach((r, i) => r.classList.toggle('on', i === on));
-      this.marked = on;
-      if (on >= 0) this.reveal(this.regions[on]);
+      const key = `${on}${this.cur.lang}`;
+      if (key === this.marked) return;
+      this.regions.forEach((r, i) => r.show(i === on ? this.cur.lang : null));
+      if (on >= 0 && parseInt(this.marked, 10) !== on) this.reveal(this.regions[on].el);
+      this.marked = key;
     }
 
     /** 目前這句不在畫面裡（或被播放列擋住）才捲動 */
@@ -199,11 +215,49 @@
 
     destroy() {
       this.dead = true;
+      this.watch(false);
       this.audio.pause();
       this.audio.removeAttribute('src');
       this.bar.remove();
     }
   }
 
-  global.AnalectsAudio = { loadIndex, Player };
+  /**
+   * 投影片上的一句：整塊可以點；唸到時，正在唸的語言加淡底色，中文再標出目前這個字。
+   * box：整句範圍；zh、en：文字範圍；chars：每個漢字的範圍（單位都是英吋）
+   */
+  function region(label, box, zh, en, chars, slideW, slideH) {
+    const pct = (v) => `${v * 100}%`;
+    const place = (e, r, W, H, x0, y0) => {
+      e.style.left = pct((r.x - x0) / W); e.style.top = pct((r.y - y0) / H);
+      e.style.width = pct(r.w / W); e.style.height = pct(r.h / H);
+      return e;
+    };
+    const btn = place(el('button', 'say'), box, slideW, slideH, 0, 0);
+    btn.type = 'button';
+    btn.setAttribute('aria-label', label);
+    const inner = (cls, r) => btn.appendChild(place(el('span', cls), r, box.w, box.h, box.x, box.y));
+    const marks = { zh: inner('say-hl', zh), en: en && inner('say-hl', en) };
+    const cursor = inner('say-ch', chars[0]);
+    let shown = -1;
+    const char = (k) => {
+      if (k === shown) return;
+      // 同一句往右移才滑動；剛出現時直接就位，不從上次的位置飛過來
+      cursor.classList.toggle('jump', shown < 0 || k < shown);
+      if (k >= 0) place(cursor, chars[k], box.w, box.h, box.x, box.y);
+      cursor.classList.toggle('on', k >= 0);
+      shown = k;
+    };
+    return {
+      el: btn,
+      count: chars.length,
+      show(lang) {
+        for (const l of ['zh', 'en']) if (marks[l]) marks[l].classList.toggle('on', l === lang);
+        if (lang !== 'zh') char(-1);
+      },
+      char,
+    };
+  }
+
+  global.AnalectsAudio = { loadIndex, Player, region };
 })(window);

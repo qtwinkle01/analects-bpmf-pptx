@@ -4,7 +4,7 @@
  *
  * op 型別：
  *   {t:'rect',  x,y,w,h, fill?, line?, radius?}
- *   {t:'image', canvas, x,y,w,h}
+ *   {t:'image', canvas, x,y,w,h, chars?}   chars：每個漢字（連同右側注音）的 {x,w}，給朗讀逐字標示用
  *   {t:'text',  text, x,y,w,h, size(pt), color, align, bold?, italic?, valign?, cjk?, warn?}
  * 課文的 op 另有 seg：屬於這一頁的第幾句（說話者也算一句），給朗讀標示位置用
  */
@@ -75,7 +75,9 @@
     let naturalW = r.width / DPI, scale = 1, w = naturalW;
     if (naturalW > AVAIL) { scale = AVAIL / naturalW; w = AVAIL; }
     const h = (r.height / DPI) * scale;
-    ops.push({ t: 'image', canvas: r.canvas, x: XM, y, w, h });
+    const em = (Math.round(size * k) / DPI) * scale;     // 一個字連注音寬 1.5em，字身中心在 0.5em
+    const chars = r.centers.map((cx) => ({ x: XM + (cx / DPI) * scale - em * 0.5, w: em * 1.5 }));
+    ops.push({ t: 'image', canvas: r.canvas, x: XM, y, w, h, chars });
     let bottom = y + h;
 
     const pySize = halfPt(22 * k), enSize = halfPt(23 * k);

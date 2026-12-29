@@ -138,9 +138,14 @@ a.book-card:hover { border-color: var(--red); }
 /* ---------- 朗讀 ---------- */
 .slide-wrap { position: relative; width: 100%; max-width: 820px; }
 .slide-wrap canvas { display: block; }
-.say { position: absolute; left: .8%; right: .8%; width: 98.4%; padding: 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; mix-blend-mode: multiply; }
-.say:hover { background: #f6ecd6; }
-.say.on { background: #ffe9a8; }
+.say { position: absolute; padding: 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; mix-blend-mode: multiply; }
+.say:hover { background: #f8f1e2; }
+.say-hl, .say-ch { position: absolute; border-radius: 7px; opacity: 0; pointer-events: none; }
+.say-hl { background: #fdf0cc; transition: opacity .22s ease; }
+.say-ch { background: #f7cf7c; transition: opacity .12s ease, left .09s ease-out; }
+.say-ch.jump { transition: opacity .12s ease; }
+.say-hl.on, .say-ch.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .say-hl, .say-ch, .say-ch.jump { transition: none; } }
 .say:focus-visible { outline: 2px solid var(--red); outline-offset: -2px; }
 .audio-bar {
   position: sticky; bottom: 10px; z-index: 15; max-width: 820px; margin: 16px auto 0; padding: 9px 14px;
