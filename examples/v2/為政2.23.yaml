@@ -1,0 +1,52 @@
+# 論語．為政 2.23（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.23 · Analects 2.23"
+    speaker: { zh: "子張問：", py: "Zǐ zhāng wèn", en: "Zizhang asked," }
+    lines:
+      - zh: "「十世可知也？」"
+        py: "shí shì kě zhī yě"
+        en: "“Can we know what things will be like ten generations from now?”"
+
+  - type: content
+    tag: "為政 2.23 · Analects 2.23"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「殷因於夏禮，"
+        py: "Yīn yīn yú Xià lǐ"
+        en: "“The Yin dynasty followed the rites of the Xia;"
+      - zh: "所損益，可知也；"
+        py: "suǒ sǔn yì kě zhī yě"
+        en: "what it took away and added can be known."
+
+  - type: content
+    tag: "為政 2.23 · Analects 2.23"
+    lines:
+      - zh: "周因於殷禮，"
+        py: "Zhōu yīn yú Yīn lǐ"
+        en: "The Zhou dynasty followed the rites of the Yin;"
+      - zh: "所損益，可知也。"
+        py: "suǒ sǔn yì kě zhī yě"
+        en: "what it took away and added can be known."
+
+  - type: content
+    tag: "為政 2.23 · Analects 2.23"
+    lines:
+      - zh: "其或繼周者，"
+        py: "qí huò jì Zhōu zhě"
+        en: "Whoever may follow the Zhou,"
+      - zh: "雖百世，可知也。」"
+        py: "suī bǎi shì kě zhī yě"
+        en: "even a hundred generations from now, can be known.”"
+
+  - type: vocab
+    tag: "為政 2.23 · Analects 2.23"
+    words:
+      - { zh: "世", py: "shì", en: "a generation" }
+      - { zh: "因", py: "yīn", en: "to follow, to build on" }
+      - { zh: "損益", py: "sǔn yì", en: "to take away and to add" }

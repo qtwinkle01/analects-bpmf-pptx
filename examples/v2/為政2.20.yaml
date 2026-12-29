@@ -1,0 +1,45 @@
+# 論語．為政 2.20（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.20 · Analects 2.20"
+    speaker: { zh: "季康子問：", py: "Jì kāng zǐ wèn", en: "Ji Kangzi asked," }
+    lines:
+      - zh: "「使民敬、忠以勸，"
+        py: "shǐ mín jìng zhōng yǐ quàn"
+        en: "“To make the people respectful, loyal, and eager to do good,"
+      - zh: "如之何？」"
+        py: "rú zhī hé"
+        en: "what should be done?”"
+
+  - type: content
+    tag: "為政 2.20 · Analects 2.20"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「臨之以莊，則敬；"
+        py: "lín zhī yǐ zhuāng zé jìng"
+        en: "“Treat them with dignity, and they will be respectful;"
+      - zh: "孝慈，則忠；"
+        py: "xiào cí zé zhōng"
+        en: "be filial and kind, and they will be loyal;"
+
+  - type: content
+    tag: "為政 2.20 · Analects 2.20"
+    lines:
+      - zh: "舉善而教不能，"
+        py: "jǔ shàn ér jiào bù néng"
+        en: "promote the good and teach those who lack ability,"
+      - zh: "則勸。」"
+        py: "zé quàn"
+        en: "and they will be eager to do good.”"
+
+  - type: vocab
+    tag: "為政 2.20 · Analects 2.20"
+    words:
+      - { zh: "莊", py: "zhuāng", en: "dignified, serious" }
+      - { zh: "慈", py: "cí", en: "kind, loving" }
+      - { zh: "勸", py: "quàn", en: "to encourage; to be eager to do good" }

@@ -7,7 +7,7 @@ status: reviewed
 slides:
   - type: content
     tag: "學而 1.2 · Analects 1.2"
-    speaker: { zh: "有子曰：", py: "Yǒu zǐ yuē", en: "The philosopher You said," }
+    speaker: { zh: "有子曰：", py: "Yǒu zǐ yuē", en: "Youzi said," }
     lines:
       - zh: "「其為人也孝[弟:2]，"
         py: "qí wéi rén yě xiào tì"

@@ -1,0 +1,37 @@
+# 論語．為政 2.10（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.10 · Analects 2.10"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「視其所以，"
+        py: "shì qí suǒ yǐ"
+        en: "“Look at what a person does;"
+      - zh: "觀其所由，"
+        py: "guān qí suǒ yóu"
+        en: "observe the reasons behind it;"
+
+  - type: content
+    tag: "為政 2.10 · Analects 2.10"
+    lines:
+      - zh: "察其所安，"
+        py: "chá qí suǒ ān"
+        en: "examine what makes him feel at ease."
+      - zh: "人焉廋哉？"
+        py: "rén yān sōu zāi"
+        en: "How can he hide who he is?"
+      - zh: "人焉廋哉？」"
+        py: "rén yān sōu zāi"
+        en: "How can he hide who he is?”"
+
+  - type: vocab
+    tag: "為政 2.10 · Analects 2.10"
+    words:
+      - { zh: "視", py: "shì", en: "to look at" }
+      - { zh: "察", py: "chá", en: "to examine" }
+      - { zh: "廋", py: "sōu", en: "to hide" }

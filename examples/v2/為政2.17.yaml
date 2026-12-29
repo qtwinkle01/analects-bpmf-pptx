@@ -1,0 +1,40 @@
+# 論語．為政 2.17（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "女：底本作「汝」，這裡用通行本的「女」，讀 ㄖㄨˇ"
+  - "是知也：標 ㄓ zhī；也有人解作「智」，讀 ㄓˋ"
+
+slides:
+  - type: content
+    tag: "為政 2.17 · Analects 2.17"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「由！"
+        py: "Yóu"
+        en: "“You (Zilu)!"
+      - zh: "誨[女|ㄖㄨˇ]知之乎？"
+        py: "huì rǔ zhī zhī hū"
+        en: "Shall I teach you what it is to know?"
+
+  - type: content
+    tag: "為政 2.17 · Analects 2.17"
+    lines:
+      - zh: "知之為知之，"
+        py: "zhī zhī wéi zhī zhī"
+        en: "When you know something, say that you know it;"
+      - zh: "不知為不知，"
+        py: "bù zhī wéi bù zhī"
+        en: "when you do not know, say that you do not know."
+      - zh: "是知也。」"
+        py: "shì zhī yě"
+        en: "That is true knowledge.”"
+
+  - type: vocab
+    tag: "為政 2.17 · Analects 2.17"
+    words:
+      - { zh: "誨", py: "huì", en: "to teach" }
+      - { zh: "[女|ㄖㄨˇ]", py: "rǔ", en: "you (same as 汝)" }
+      - { zh: "知", py: "zhī", en: "to know; knowledge" }

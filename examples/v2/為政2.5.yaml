@@ -1,0 +1,58 @@
+# 論語．為政 2.5（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.5 · Analects 2.5"
+    speaker: { zh: "孟懿子問孝。子曰：", py: "Mèng yì zǐ wèn xiào Zǐ yuē", en: "Meng Yizi asked about filial piety. Confucius said," }
+    lines:
+      - zh: "「無違。」"
+        py: "wú wéi"
+        en: "“Never go against it.”"
+
+  - type: content
+    tag: "為政 2.5 · Analects 2.5"
+    speaker: { zh: "樊遲御，子告之曰：", py: "Fán chí yù zǐ gào zhī yuē", en: "When Fan Chi was driving his carriage, Confucius told him," }
+    lines:
+      - zh: "「孟孫問孝於我，"
+        py: "Mèng sūn wèn xiào yú wǒ"
+        en: "“Mengsun asked me about filial piety,"
+      - zh: "我對曰『無違』。」"
+        py: "wǒ duì yuē wú wéi"
+        en: "and I answered, ‘Never go against it.’”"
+
+  - type: content
+    tag: "為政 2.5 · Analects 2.5"
+    speaker: { zh: "樊遲曰：", py: "Fán chí yuē", en: "Fan Chi said," }
+    lines:
+      - zh: "「何謂也？」"
+        py: "hé wèi yě"
+        en: "“What did you mean?”"
+
+  - type: content
+    tag: "為政 2.5 · Analects 2.5"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「生，事之以禮；"
+        py: "shēng shì zhī yǐ lǐ"
+        en: "“While parents are alive, serve them with propriety;"
+
+  - type: content
+    tag: "為政 2.5 · Analects 2.5"
+    lines:
+      - zh: "死，葬之以禮，"
+        py: "sǐ zàng zhī yǐ lǐ"
+        en: "when they die, bury them with propriety,"
+      - zh: "祭之以禮。」"
+        py: "jì zhī yǐ lǐ"
+        en: "and offer sacrifices to them with propriety.”"
+
+  - type: vocab
+    tag: "為政 2.5 · Analects 2.5"
+    words:
+      - { zh: "違", py: "wéi", en: "to go against" }
+      - { zh: "葬", py: "zàng", en: "to bury" }
+      - { zh: "祭", py: "jì", en: "to offer sacrifices" }

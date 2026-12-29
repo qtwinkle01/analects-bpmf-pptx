@@ -1,0 +1,24 @@
+# 論語．為政 2.14（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.14 · Analects 2.14"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「君子周而[不:1][比:1]，"
+        py: "jūn zǐ zhōu ér bú bì"
+        en: "“A gentleman cares for everyone and does not form cliques;"
+      - zh: "小人[比:1]而不周。」"
+        py: "xiǎo rén bì ér bù zhōu"
+        en: "a petty person forms cliques and does not care for everyone.”"
+
+  - type: vocab
+    tag: "為政 2.14 · Analects 2.14"
+    words:
+      - { zh: "周", py: "zhōu", en: "to care for everyone" }
+      - { zh: "[比:1]", py: "bì", en: "to form cliques" }
+      - { zh: "小人", py: "xiǎo rén", en: "a petty person" }

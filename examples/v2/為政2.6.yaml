@@ -1,0 +1,23 @@
+# 論語．為政 2.6（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "唯其疾之憂：依朱注解作「父母擔心子女生病」；另一說是「子女只有生病才讓父母擔心」"
+
+slides:
+  - type: content
+    tag: "為政 2.6 · Analects 2.6"
+    speaker: { zh: "孟武伯問孝。子曰：", py: "Mèng wǔ bó wèn xiào Zǐ yuē", en: "Meng Wubo asked about filial piety. Confucius said," }
+    lines:
+      - zh: "「父母唯其疾之憂。」"
+        py: "fù mǔ wéi qí jí zhī yōu"
+        en: "“Parents worry above all that their children may fall ill.”"
+
+  - type: vocab
+    tag: "為政 2.6 · Analects 2.6"
+    words:
+      - { zh: "唯", py: "wéi", en: "only" }
+      - { zh: "疾", py: "jí", en: "illness" }
+      - { zh: "憂", py: "yōu", en: "to worry" }

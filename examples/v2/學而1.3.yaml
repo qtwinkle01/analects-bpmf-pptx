@@ -7,7 +7,7 @@ status: reviewed
 slides:
   - type: content
     tag: "學而 1.3 · Analects 1.3"
-    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "The Master said," }
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
     lines:
       - zh: "「巧言令色，"
         py: "qiǎo yán lìng sè"

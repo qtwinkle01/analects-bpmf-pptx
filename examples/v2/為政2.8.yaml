@@ -1,0 +1,51 @@
+# 論語．為政 2.8（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "食：依朱注讀 ㄙˋ sì（飯食）；也有人讀 ㄕˊ"
+  - "曾：作「竟然」解，標 ㄗㄥ zēng；也有人讀 ㄘㄥˊ"
+
+slides:
+  - type: content
+    tag: "為政 2.8 · Analects 2.8"
+    speaker: { zh: "子夏問孝。子曰：", py: "Zǐ xià wèn xiào Zǐ yuē", en: "Zixia asked about filial piety. Confucius said," }
+    lines:
+      - zh: "「色難。"
+        py: "sè nán"
+        en: "“The hard part is keeping a kind expression on one’s face."
+
+  - type: content
+    tag: "為政 2.8 · Analects 2.8"
+    lines:
+      - zh: "有事，"
+        py: "yǒu shì"
+        en: "When there is work to be done,"
+      - zh: "弟子服其勞；"
+        py: "dì zǐ fú qí láo"
+        en: "the young take on the effort;"
+
+  - type: content
+    tag: "為政 2.8 · Analects 2.8"
+    lines:
+      - zh: "有酒[食:1]，"
+        py: "yǒu jiǔ sì"
+        en: "when there is wine and food,"
+      - zh: "先生饌，"
+        py: "xiān shēng zhuàn"
+        en: "the elders are served first."
+
+  - type: content
+    tag: "為政 2.8 · Analects 2.8"
+    lines:
+      - zh: "[曾:1]是以為孝乎？」"
+        py: "zēng shì yǐ wéi xiào hū"
+        en: "Can this alone be considered filial piety?”"
+
+  - type: vocab
+    tag: "為政 2.8 · Analects 2.8"
+    words:
+      - { zh: "色", py: "sè", en: "facial expression" }
+      - { zh: "勞", py: "láo", en: "work, effort" }
+      - { zh: "饌", py: "zhuàn", en: "to eat and drink; a meal" }

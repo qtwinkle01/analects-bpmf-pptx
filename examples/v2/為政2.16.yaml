@@ -1,0 +1,26 @@
+# 論語．為政 2.16（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "攻：依朱注解作「專心研究」；另一說是「攻擊」，整句解作「批判錯誤的學說，禍害就會停止」"
+
+slides:
+  - type: content
+    tag: "為政 2.16 · Analects 2.16"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「攻乎異端，"
+        py: "gōng hū yì duān"
+        en: "“To devote oneself to wrong teachings"
+      - zh: "斯害也已。」"
+        py: "sī hài yě yǐ"
+        en: "is harmful indeed!”"
+
+  - type: vocab
+    tag: "為政 2.16 · Analects 2.16"
+    words:
+      - { zh: "攻", py: "gōng", en: "to devote oneself to; to attack" }
+      - { zh: "異端", py: "yì duān", en: "wrong or extreme teachings" }
+      - { zh: "害", py: "hài", en: "harm" }

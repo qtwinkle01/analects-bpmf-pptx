@@ -1,0 +1,46 @@
+# 論語．為政 2.7（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "養：依朱注讀去聲 ㄧㄤˋ（奉養）"
+
+slides:
+  - type: content
+    tag: "為政 2.7 · Analects 2.7"
+    speaker: { zh: "子游問孝。子曰：", py: "Zǐ yóu wèn xiào Zǐ yuē", en: "Ziyou asked about filial piety. Confucius said," }
+    lines:
+      - zh: "「今之孝者，"
+        py: "jīn zhī xiào zhě"
+        en: "“Those who are called filial today"
+      - zh: "是謂能[養:1]。"
+        py: "shì wèi néng yàng"
+        en: "are simply those who can feed their parents."
+
+  - type: content
+    tag: "為政 2.7 · Analects 2.7"
+    lines:
+      - zh: "至於犬馬，"
+        py: "zhì yú quǎn mǎ"
+        en: "But even dogs and horses"
+      - zh: "皆能有[養:1]；"
+        py: "jiē néng yǒu yàng"
+        en: "are all given food."
+
+  - type: content
+    tag: "為政 2.7 · Analects 2.7"
+    lines:
+      - zh: "[不:1]敬，"
+        py: "bú jìng"
+        en: "Without respect,"
+      - zh: "何以別乎？」"
+        py: "hé yǐ bié hū"
+        en: "what is the difference?”"
+
+  - type: vocab
+    tag: "為政 2.7 · Analects 2.7"
+    words:
+      - { zh: "[養:1]", py: "yàng", en: "to provide for (one’s parents)" }
+      - { zh: "犬馬", py: "quǎn mǎ", en: "dogs and horses" }
+      - { zh: "敬", py: "jìng", en: "respect" }

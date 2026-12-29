@@ -9,7 +9,7 @@
     "speaker": {
      "zh": "子曰：",
      "py": "Zǐ yuē",
-     "en": "The Master said,"
+     "en": "Confucius said,"
     },
     "lines": [
      {
@@ -89,7 +89,7 @@
     "speaker": {
      "zh": "有子曰：",
      "py": "Yǒu zǐ yuē",
-     "en": "The philosopher You said,"
+     "en": "Youzi said,"
     },
     "lines": [
      {
@@ -190,7 +190,7 @@
     "speaker": {
      "zh": "子曰：",
      "py": "Zǐ yuē",
-     "en": "The Master said,"
+     "en": "Confucius said,"
     },
     "lines": [
      {
@@ -505,7 +505,7 @@
      {
       "zh": "易",
       "py": "yì",
-      "en": "to justify ourselves"
+      "en": "to make light of"
      },
      {
       "zh": "父母",
@@ -707,12 +707,12 @@
      {
       "zh": "夫子之求之也，",
       "py": "fū zǐ zhī qiú zhī yě",
-      "en": "Isn’t the Master’s way of seeking knowledge"
+      "en": "Isn’t the Master’s way of seeking it"
      },
      {
       "zh": "其諸異乎人之求之[與:2]？」",
       "py": "qí zhū yì hū rén zhī qiú zhī yú",
-      "en": "different from how others seek it?”"
+      "en": "different from that of others?”"
      }
     ]
    },
@@ -755,12 +755,12 @@
      {
       "zh": "「父在，觀其志；",
       "py": "fù zài guān qí zhì",
-      "en": "“When the father is alive, observe his intentions;"
+      "en": "“While a man’s father is alive, observe the son’s intentions;"
      },
      {
       "zh": "父[沒:1]，觀其行；",
       "py": "fù mò guān qí xíng",
-      "en": "when the father passes away, observe his conduct."
+      "en": "when the father has passed away, observe the son’s conduct."
      }
     ]
    },
@@ -936,12 +936,12 @@
      {
       "zh": "因不失其親，",
       "py": "yīn bù shī qí qīn",
-      "en": "Furthermore, one should not lose one’s relatives,"
+      "en": "When those one relies on are people worthy of closeness,"
      },
      {
       "zh": "亦可宗也。」",
       "py": "yì kě zōng yě",
-      "en": "and one can be respected as a successor.”"
+      "en": "they can also be looked up to and followed.”"
      }
     ]
    },
@@ -1149,7 +1149,7 @@
      {
       "zh": "告諸往而知來者。」",
       "py": "gào zhū wǎng ér zhī lái zhě",
-      "en": "You understand the past and can foresee the future.”"
+      "en": "When I tell you one thing, you can work out what follows.”"
      }
     ]
    },
@@ -1219,6 +1219,1718 @@
       "zh": "人",
       "py": "rén",
       "en": "others, people"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.1": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "共：依朱注通「拱」，標 ㄍㄨㄥˇ gǒng；也有人讀 ㄍㄨㄥˋ"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.1 · Analects 2.1",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「為政以德，",
+      "py": "wéi zhèng yǐ dé",
+      "en": "“One who governs by virtue"
+     },
+     {
+      "zh": "譬如北辰，",
+      "py": "pì rú běi chén",
+      "en": "may be compared to the North Star:"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.1 · Analects 2.1",
+    "lines": [
+     {
+      "zh": "居其所",
+      "py": "jū qí suǒ",
+      "en": "it stays in its place,"
+     },
+     {
+      "zh": "而眾星[共|ㄍㄨㄥˇ]之。」",
+      "py": "ér zhòng xīng gǒng zhī",
+      "en": "and all the other stars turn around it in respect.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.1 · Analects 2.1",
+    "words": [
+     {
+      "zh": "為政",
+      "py": "wéi zhèng",
+      "en": "to govern"
+     },
+     {
+      "zh": "德",
+      "py": "dé",
+      "en": "virtue"
+     },
+     {
+      "zh": "北辰",
+      "py": "běi chén",
+      "en": "the North Star"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.2": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.2 · Analects 2.2",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「詩三百，",
+      "py": "shī sān bǎi",
+      "en": "“The Book of Poetry has three hundred poems,"
+     },
+     {
+      "zh": "[一:2]言以蔽之，",
+      "py": "yì yán yǐ bì zhī",
+      "en": "but one phrase can sum them all up:"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.2 · Analects 2.2",
+    "lines": [
+     {
+      "zh": "曰：『思無邪。』」",
+      "py": "yuē sī wú xié",
+      "en": "‘Let there be no wrong in your thoughts.’”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.2 · Analects 2.2",
+    "words": [
+     {
+      "zh": "詩",
+      "py": "shī",
+      "en": "poetry; the Book of Poetry"
+     },
+     {
+      "zh": "蔽",
+      "py": "bì",
+      "en": "to cover; to sum up"
+     },
+     {
+      "zh": "邪",
+      "py": "xié",
+      "en": "wrong, improper"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.3": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "格：依「格，正也」譯為 correct themselves；朱注主要解作「至」（達到善）"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.3 · Analects 2.3",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「[道|ㄉㄠˇ]之以政，",
+      "py": "dǎo zhī yǐ zhèng",
+      "en": "“Lead the people with government orders"
+     },
+     {
+      "zh": "齊之以刑，",
+      "py": "qí zhī yǐ xíng",
+      "en": "and keep them in line with punishments,"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.3 · Analects 2.3",
+    "lines": [
+     {
+      "zh": "民免而無恥；",
+      "py": "mín miǎn ér wú chǐ",
+      "en": "and they will avoid punishment but have no sense of shame."
+     },
+     {
+      "zh": "[道|ㄉㄠˇ]之以德，",
+      "py": "dǎo zhī yǐ dé",
+      "en": "Lead them with virtue"
+     },
+     {
+      "zh": "齊之以禮，",
+      "py": "qí zhī yǐ lǐ",
+      "en": "and keep them in line with propriety,"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.3 · Analects 2.3",
+    "lines": [
+     {
+      "zh": "有恥且格。」",
+      "py": "yǒu chǐ qiě gé",
+      "en": "and they will have a sense of shame and correct themselves.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.3 · Analects 2.3",
+    "words": [
+     {
+      "zh": "刑",
+      "py": "xíng",
+      "en": "punishment"
+     },
+     {
+      "zh": "恥",
+      "py": "chǐ",
+      "en": "a sense of shame"
+     },
+     {
+      "zh": "格",
+      "py": "gé",
+      "en": "to correct oneself"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.4": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "踰：底本作「逾」，這裡用通行本的「踰」"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.4 · Analects 2.4",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「吾十[有:1]五而志于學，",
+      "py": "wú shí yòu wǔ ér zhì yú xué",
+      "en": "“At fifteen, I set my heart on learning."
+     },
+     {
+      "zh": "三十而立，",
+      "py": "sān shí ér lì",
+      "en": "At thirty, I stood firm."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.4 · Analects 2.4",
+    "lines": [
+     {
+      "zh": "四十而[不:1]惑，",
+      "py": "sì shí ér bú huò",
+      "en": "At forty, I had no more doubts."
+     },
+     {
+      "zh": "五十而知天命，",
+      "py": "wǔ shí ér zhī tiān mìng",
+      "en": "At fifty, I understood the will of Heaven."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.4 · Analects 2.4",
+    "lines": [
+     {
+      "zh": "六十而耳順，",
+      "py": "liù shí ér ěr shùn",
+      "en": "At sixty, I could hear any words with an open mind."
+     },
+     {
+      "zh": "七十而從心所欲，",
+      "py": "qī shí ér cóng xīn suǒ yù",
+      "en": "At seventy, I could follow whatever my heart desired"
+     },
+     {
+      "zh": "不踰矩。」",
+      "py": "bù yú jǔ",
+      "en": "without going beyond what is right.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.4 · Analects 2.4",
+    "words": [
+     {
+      "zh": "立",
+      "py": "lì",
+      "en": "to stand firm"
+     },
+     {
+      "zh": "惑",
+      "py": "huò",
+      "en": "to be in doubt"
+     },
+     {
+      "zh": "天命",
+      "py": "tiān mìng",
+      "en": "the will of Heaven"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.5": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.5 · Analects 2.5",
+    "speaker": {
+     "zh": "孟懿子問孝。子曰：",
+     "py": "Mèng yì zǐ wèn xiào Zǐ yuē",
+     "en": "Meng Yizi asked about filial piety. Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「無違。」",
+      "py": "wú wéi",
+      "en": "“Never go against it.”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.5 · Analects 2.5",
+    "speaker": {
+     "zh": "樊遲御，子告之曰：",
+     "py": "Fán chí yù zǐ gào zhī yuē",
+     "en": "When Fan Chi was driving his carriage, Confucius told him,"
+    },
+    "lines": [
+     {
+      "zh": "「孟孫問孝於我，",
+      "py": "Mèng sūn wèn xiào yú wǒ",
+      "en": "“Mengsun asked me about filial piety,"
+     },
+     {
+      "zh": "我對曰『無違』。」",
+      "py": "wǒ duì yuē wú wéi",
+      "en": "and I answered, ‘Never go against it.’”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.5 · Analects 2.5",
+    "speaker": {
+     "zh": "樊遲曰：",
+     "py": "Fán chí yuē",
+     "en": "Fan Chi said,"
+    },
+    "lines": [
+     {
+      "zh": "「何謂也？」",
+      "py": "hé wèi yě",
+      "en": "“What did you mean?”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.5 · Analects 2.5",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「生，事之以禮；",
+      "py": "shēng shì zhī yǐ lǐ",
+      "en": "“While parents are alive, serve them with propriety;"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.5 · Analects 2.5",
+    "lines": [
+     {
+      "zh": "死，葬之以禮，",
+      "py": "sǐ zàng zhī yǐ lǐ",
+      "en": "when they die, bury them with propriety,"
+     },
+     {
+      "zh": "祭之以禮。」",
+      "py": "jì zhī yǐ lǐ",
+      "en": "and offer sacrifices to them with propriety.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.5 · Analects 2.5",
+    "words": [
+     {
+      "zh": "違",
+      "py": "wéi",
+      "en": "to go against"
+     },
+     {
+      "zh": "葬",
+      "py": "zàng",
+      "en": "to bury"
+     },
+     {
+      "zh": "祭",
+      "py": "jì",
+      "en": "to offer sacrifices"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.6": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "唯其疾之憂：依朱注解作「父母擔心子女生病」；另一說是「子女只有生病才讓父母擔心」"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.6 · Analects 2.6",
+    "speaker": {
+     "zh": "孟武伯問孝。子曰：",
+     "py": "Mèng wǔ bó wèn xiào Zǐ yuē",
+     "en": "Meng Wubo asked about filial piety. Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「父母唯其疾之憂。」",
+      "py": "fù mǔ wéi qí jí zhī yōu",
+      "en": "“Parents worry above all that their children may fall ill.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.6 · Analects 2.6",
+    "words": [
+     {
+      "zh": "唯",
+      "py": "wéi",
+      "en": "only"
+     },
+     {
+      "zh": "疾",
+      "py": "jí",
+      "en": "illness"
+     },
+     {
+      "zh": "憂",
+      "py": "yōu",
+      "en": "to worry"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.7": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "養：依朱注讀去聲 ㄧㄤˋ（奉養）"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.7 · Analects 2.7",
+    "speaker": {
+     "zh": "子游問孝。子曰：",
+     "py": "Zǐ yóu wèn xiào Zǐ yuē",
+     "en": "Ziyou asked about filial piety. Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「今之孝者，",
+      "py": "jīn zhī xiào zhě",
+      "en": "“Those who are called filial today"
+     },
+     {
+      "zh": "是謂能[養:1]。",
+      "py": "shì wèi néng yàng",
+      "en": "are simply those who can feed their parents."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.7 · Analects 2.7",
+    "lines": [
+     {
+      "zh": "至於犬馬，",
+      "py": "zhì yú quǎn mǎ",
+      "en": "But even dogs and horses"
+     },
+     {
+      "zh": "皆能有[養:1]；",
+      "py": "jiē néng yǒu yàng",
+      "en": "are all given food."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.7 · Analects 2.7",
+    "lines": [
+     {
+      "zh": "[不:1]敬，",
+      "py": "bú jìng",
+      "en": "Without respect,"
+     },
+     {
+      "zh": "何以別乎？」",
+      "py": "hé yǐ bié hū",
+      "en": "what is the difference?”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.7 · Analects 2.7",
+    "words": [
+     {
+      "zh": "[養:1]",
+      "py": "yàng",
+      "en": "to provide for (one’s parents)"
+     },
+     {
+      "zh": "犬馬",
+      "py": "quǎn mǎ",
+      "en": "dogs and horses"
+     },
+     {
+      "zh": "敬",
+      "py": "jìng",
+      "en": "respect"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.8": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "食：依朱注讀 ㄙˋ sì（飯食）；也有人讀 ㄕˊ",
+   "曾：作「竟然」解，標 ㄗㄥ zēng；也有人讀 ㄘㄥˊ"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.8 · Analects 2.8",
+    "speaker": {
+     "zh": "子夏問孝。子曰：",
+     "py": "Zǐ xià wèn xiào Zǐ yuē",
+     "en": "Zixia asked about filial piety. Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「色難。",
+      "py": "sè nán",
+      "en": "“The hard part is keeping a kind expression on one’s face."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.8 · Analects 2.8",
+    "lines": [
+     {
+      "zh": "有事，",
+      "py": "yǒu shì",
+      "en": "When there is work to be done,"
+     },
+     {
+      "zh": "弟子服其勞；",
+      "py": "dì zǐ fú qí láo",
+      "en": "the young take on the effort;"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.8 · Analects 2.8",
+    "lines": [
+     {
+      "zh": "有酒[食:1]，",
+      "py": "yǒu jiǔ sì",
+      "en": "when there is wine and food,"
+     },
+     {
+      "zh": "先生饌，",
+      "py": "xiān shēng zhuàn",
+      "en": "the elders are served first."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.8 · Analects 2.8",
+    "lines": [
+     {
+      "zh": "[曾:1]是以為孝乎？」",
+      "py": "zēng shì yǐ wéi xiào hū",
+      "en": "Can this alone be considered filial piety?”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.8 · Analects 2.8",
+    "words": [
+     {
+      "zh": "色",
+      "py": "sè",
+      "en": "facial expression"
+     },
+     {
+      "zh": "勞",
+      "py": "láo",
+      "en": "work, effort"
+     },
+     {
+      "zh": "饌",
+      "py": "zhuàn",
+      "en": "to eat and drink; a meal"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.9": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.9 · Analects 2.9",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「吾與回言終日，",
+      "py": "wú yǔ Huí yán zhōng rì",
+      "en": "“I talked with Yan Hui all day long,"
+     },
+     {
+      "zh": "不違，如愚。",
+      "py": "bù wéi rú yú",
+      "en": "and he never disagreed, as if he were slow."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.9 · Analects 2.9",
+    "lines": [
+     {
+      "zh": "退而[省:1]其私，",
+      "py": "tuì ér xǐng qí sī",
+      "en": "But when I observed how he lived on his own,"
+     },
+     {
+      "zh": "亦足以發，",
+      "py": "yì zú yǐ fā",
+      "en": "he was able to put what I taught into practice."
+     },
+     {
+      "zh": "回也不愚。」",
+      "py": "Huí yě bù yú",
+      "en": "Hui is not slow at all!”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.9 · Analects 2.9",
+    "words": [
+     {
+      "zh": "終日",
+      "py": "zhōng rì",
+      "en": "all day long"
+     },
+     {
+      "zh": "愚",
+      "py": "yú",
+      "en": "foolish, slow"
+     },
+     {
+      "zh": "退",
+      "py": "tuì",
+      "en": "to withdraw, to leave"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.10": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.10 · Analects 2.10",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「視其所以，",
+      "py": "shì qí suǒ yǐ",
+      "en": "“Look at what a person does;"
+     },
+     {
+      "zh": "觀其所由，",
+      "py": "guān qí suǒ yóu",
+      "en": "observe the reasons behind it;"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.10 · Analects 2.10",
+    "lines": [
+     {
+      "zh": "察其所安，",
+      "py": "chá qí suǒ ān",
+      "en": "examine what makes him feel at ease."
+     },
+     {
+      "zh": "人焉廋哉？",
+      "py": "rén yān sōu zāi",
+      "en": "How can he hide who he is?"
+     },
+     {
+      "zh": "人焉廋哉？」",
+      "py": "rén yān sōu zāi",
+      "en": "How can he hide who he is?”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.10 · Analects 2.10",
+    "words": [
+     {
+      "zh": "視",
+      "py": "shì",
+      "en": "to look at"
+     },
+     {
+      "zh": "察",
+      "py": "chá",
+      "en": "to examine"
+     },
+     {
+      "zh": "廋",
+      "py": "sōu",
+      "en": "to hide"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.11": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.11 · Analects 2.11",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「溫故而知新，",
+      "py": "wēn gù ér zhī xīn",
+      "en": "“One who reviews the old and learns something new from it"
+     },
+     {
+      "zh": "可以為師矣。」",
+      "py": "kě yǐ wéi shī yǐ",
+      "en": "can be a teacher.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.11 · Analects 2.11",
+    "words": [
+     {
+      "zh": "溫",
+      "py": "wēn",
+      "en": "to review"
+     },
+     {
+      "zh": "故",
+      "py": "gù",
+      "en": "old; what one has learned"
+     },
+     {
+      "zh": "師",
+      "py": "shī",
+      "en": "a teacher"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.12": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.12 · Analects 2.12",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「君子[不:1]器。」",
+      "py": "jūn zǐ bú qì",
+      "en": "“A gentleman is not a tool made for only one use.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.12 · Analects 2.12",
+    "words": [
+     {
+      "zh": "君子",
+      "py": "jūn zǐ",
+      "en": "a gentleman; person of virtue"
+     },
+     {
+      "zh": "器",
+      "py": "qì",
+      "en": "a tool, a vessel"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.13": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.13 · Analects 2.13",
+    "speaker": {
+     "zh": "子貢問君子。子曰：",
+     "py": "Zǐ gòng wèn jūn zǐ Zǐ yuē",
+     "en": "Zigong asked about the gentleman. Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「先行其言，",
+      "py": "xiān xíng qí yán",
+      "en": "“He first practices what he wants to say,"
+     },
+     {
+      "zh": "而後從之。」",
+      "py": "ér hòu cóng zhī",
+      "en": "and only then says it.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.13 · Analects 2.13",
+    "words": [
+     {
+      "zh": "先",
+      "py": "xiān",
+      "en": "first"
+     },
+     {
+      "zh": "行",
+      "py": "xíng",
+      "en": "to do, to practice"
+     },
+     {
+      "zh": "從",
+      "py": "cóng",
+      "en": "to follow"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.14": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.14 · Analects 2.14",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「君子周而[不:1][比:1]，",
+      "py": "jūn zǐ zhōu ér bú bì",
+      "en": "“A gentleman cares for everyone and does not form cliques;"
+     },
+     {
+      "zh": "小人[比:1]而不周。」",
+      "py": "xiǎo rén bì ér bù zhōu",
+      "en": "a petty person forms cliques and does not care for everyone.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.14 · Analects 2.14",
+    "words": [
+     {
+      "zh": "周",
+      "py": "zhōu",
+      "en": "to care for everyone"
+     },
+     {
+      "zh": "[比:1]",
+      "py": "bì",
+      "en": "to form cliques"
+     },
+     {
+      "zh": "小人",
+      "py": "xiǎo rén",
+      "en": "a petty person"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.15": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.15 · Analects 2.15",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「學而不思則罔，",
+      "py": "xué ér bù sī zé wǎng",
+      "en": "“Learning without thinking leads to confusion;"
+     },
+     {
+      "zh": "思而不學則殆。」",
+      "py": "sī ér bù xué zé dài",
+      "en": "thinking without learning leads to danger.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.15 · Analects 2.15",
+    "words": [
+     {
+      "zh": "思",
+      "py": "sī",
+      "en": "to think"
+     },
+     {
+      "zh": "罔",
+      "py": "wǎng",
+      "en": "confused, lost"
+     },
+     {
+      "zh": "殆",
+      "py": "dài",
+      "en": "dangerous; uneasy"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.16": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "攻：依朱注解作「專心研究」；另一說是「攻擊」，整句解作「批判錯誤的學說，禍害就會停止」"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.16 · Analects 2.16",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「攻乎異端，",
+      "py": "gōng hū yì duān",
+      "en": "“To devote oneself to wrong teachings"
+     },
+     {
+      "zh": "斯害也已。」",
+      "py": "sī hài yě yǐ",
+      "en": "is harmful indeed!”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.16 · Analects 2.16",
+    "words": [
+     {
+      "zh": "攻",
+      "py": "gōng",
+      "en": "to devote oneself to; to attack"
+     },
+     {
+      "zh": "異端",
+      "py": "yì duān",
+      "en": "wrong or extreme teachings"
+     },
+     {
+      "zh": "害",
+      "py": "hài",
+      "en": "harm"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.17": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "女：底本作「汝」，這裡用通行本的「女」，讀 ㄖㄨˇ",
+   "是知也：標 ㄓ zhī；也有人解作「智」，讀 ㄓˋ"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.17 · Analects 2.17",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「由！",
+      "py": "Yóu",
+      "en": "“You (Zilu)!"
+     },
+     {
+      "zh": "誨[女|ㄖㄨˇ]知之乎？",
+      "py": "huì rǔ zhī zhī hū",
+      "en": "Shall I teach you what it is to know?"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.17 · Analects 2.17",
+    "lines": [
+     {
+      "zh": "知之為知之，",
+      "py": "zhī zhī wéi zhī zhī",
+      "en": "When you know something, say that you know it;"
+     },
+     {
+      "zh": "不知為不知，",
+      "py": "bù zhī wéi bù zhī",
+      "en": "when you do not know, say that you do not know."
+     },
+     {
+      "zh": "是知也。」",
+      "py": "shì zhī yě",
+      "en": "That is true knowledge.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.17 · Analects 2.17",
+    "words": [
+     {
+      "zh": "誨",
+      "py": "huì",
+      "en": "to teach"
+     },
+     {
+      "zh": "[女|ㄖㄨˇ]",
+      "py": "rǔ",
+      "en": "you (same as 汝)"
+     },
+     {
+      "zh": "知",
+      "py": "zhī",
+      "en": "to know; knowledge"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.18": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "行寡悔：標 ㄒㄧㄥˊ，與學而 1.11「觀其行」一致；朱注讀去聲 ㄒㄧㄥˋ"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.18 · Analects 2.18",
+    "speaker": {
+     "zh": "子張學干祿。子曰：",
+     "py": "Zǐ zhāng xué gān lù Zǐ yuē",
+     "en": "Zizhang wanted to learn how to seek an official post. Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「多聞闕疑，",
+      "py": "duō wén quē yí",
+      "en": "“Listen much, and set aside what you doubt;"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.18 · Analects 2.18",
+    "lines": [
+     {
+      "zh": "慎言其餘，",
+      "py": "shèn yán qí yú",
+      "en": "speak carefully about the rest,"
+     },
+     {
+      "zh": "則寡尤；",
+      "py": "zé guǎ yóu",
+      "en": "and you will make few mistakes."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.18 · Analects 2.18",
+    "lines": [
+     {
+      "zh": "多見闕殆，",
+      "py": "duō jiàn quē dài",
+      "en": "See much, and set aside what you are unsure of;"
+     },
+     {
+      "zh": "慎行其餘，",
+      "py": "shèn xíng qí yú",
+      "en": "act carefully on the rest,"
+     },
+     {
+      "zh": "則寡悔。",
+      "py": "zé guǎ huǐ",
+      "en": "and you will have few regrets."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.18 · Analects 2.18",
+    "lines": [
+     {
+      "zh": "言寡尤，行寡悔，",
+      "py": "yán guǎ yóu xíng guǎ huǐ",
+      "en": "With few mistakes in speech and few regrets in action,"
+     },
+     {
+      "zh": "祿在其中矣。」",
+      "py": "lù zài qí zhōng yǐ",
+      "en": "an official post will come of itself.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.18 · Analects 2.18",
+    "words": [
+     {
+      "zh": "祿",
+      "py": "lù",
+      "en": "an official’s salary"
+     },
+     {
+      "zh": "尤",
+      "py": "yóu",
+      "en": "a fault, a mistake"
+     },
+     {
+      "zh": "悔",
+      "py": "huǐ",
+      "en": "regret"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.19": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.19 · Analects 2.19",
+    "speaker": {
+     "zh": "哀公問曰：",
+     "py": "Āi gōng wèn yuē",
+     "en": "Duke Ai asked,"
+    },
+    "lines": [
+     {
+      "zh": "「何為則民服？」",
+      "py": "hé wéi zé mín fú",
+      "en": "“What should I do so that the people will obey?”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.19 · Analects 2.19",
+    "speaker": {
+     "zh": "孔子對曰：",
+     "py": "Kǒng zǐ duì yuē",
+     "en": "Confucius replied,"
+    },
+    "lines": [
+     {
+      "zh": "「舉直錯諸枉，",
+      "py": "jǔ zhí cuò zhū wǎng",
+      "en": "“Raise the upright and place them above the crooked,"
+     },
+     {
+      "zh": "則民服；",
+      "py": "zé mín fú",
+      "en": "and the people will obey."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.19 · Analects 2.19",
+    "lines": [
+     {
+      "zh": "舉枉錯諸直，",
+      "py": "jǔ wǎng cuò zhū zhí",
+      "en": "Raise the crooked and place them above the upright,"
+     },
+     {
+      "zh": "則民不服。」",
+      "py": "zé mín bù fú",
+      "en": "and the people will not obey.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.19 · Analects 2.19",
+    "words": [
+     {
+      "zh": "服",
+      "py": "fú",
+      "en": "to obey"
+     },
+     {
+      "zh": "直",
+      "py": "zhí",
+      "en": "straight; upright"
+     },
+     {
+      "zh": "枉",
+      "py": "wǎng",
+      "en": "bent; crooked"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.20": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.20 · Analects 2.20",
+    "speaker": {
+     "zh": "季康子問：",
+     "py": "Jì kāng zǐ wèn",
+     "en": "Ji Kangzi asked,"
+    },
+    "lines": [
+     {
+      "zh": "「使民敬、忠以勸，",
+      "py": "shǐ mín jìng zhōng yǐ quàn",
+      "en": "“To make the people respectful, loyal, and eager to do good,"
+     },
+     {
+      "zh": "如之何？」",
+      "py": "rú zhī hé",
+      "en": "what should be done?”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.20 · Analects 2.20",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「臨之以莊，則敬；",
+      "py": "lín zhī yǐ zhuāng zé jìng",
+      "en": "“Treat them with dignity, and they will be respectful;"
+     },
+     {
+      "zh": "孝慈，則忠；",
+      "py": "xiào cí zé zhōng",
+      "en": "be filial and kind, and they will be loyal;"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.20 · Analects 2.20",
+    "lines": [
+     {
+      "zh": "舉善而教不能，",
+      "py": "jǔ shàn ér jiào bù néng",
+      "en": "promote the good and teach those who lack ability,"
+     },
+     {
+      "zh": "則勸。」",
+      "py": "zé quàn",
+      "en": "and they will be eager to do good.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.20 · Analects 2.20",
+    "words": [
+     {
+      "zh": "莊",
+      "py": "zhuāng",
+      "en": "dignified, serious"
+     },
+     {
+      "zh": "慈",
+      "py": "cí",
+      "en": "kind, loving"
+     },
+     {
+      "zh": "勸",
+      "py": "quàn",
+      "en": "to encourage; to be eager to do good"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.21": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.21 · Analects 2.21",
+    "speaker": {
+     "zh": "或謂孔子曰：",
+     "py": "Huò wèi Kǒng zǐ yuē",
+     "en": "Someone said to Confucius,"
+    },
+    "lines": [
+     {
+      "zh": "「子奚不為政？」",
+      "py": "zǐ xī bù wéi zhèng",
+      "en": "“Sir, why do you not take part in government?”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.21 · Analects 2.21",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「書云：",
+      "py": "shū yún",
+      "en": "“The Book of History says,"
+     },
+     {
+      "zh": "『孝乎惟孝，",
+      "py": "xiào hū wéi xiào",
+      "en": "‘Be filial, simply be filial,"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.21 · Analects 2.21",
+    "lines": [
+     {
+      "zh": "友于兄弟，",
+      "py": "yǒu yú xiōng dì",
+      "en": "and be kind to your brothers;"
+     },
+     {
+      "zh": "施於有政。』",
+      "py": "shī yú yǒu zhèng",
+      "en": "let this influence reach the government.’"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.21 · Analects 2.21",
+    "lines": [
+     {
+      "zh": "是亦為政，",
+      "py": "shì yì wéi zhèng",
+      "en": "This, too, is taking part in government."
+     },
+     {
+      "zh": "奚其為為政？」",
+      "py": "xī qí wéi wéi zhèng",
+      "en": "Why must one hold office to take part in government?”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.21 · Analects 2.21",
+    "words": [
+     {
+      "zh": "奚",
+      "py": "xī",
+      "en": "why, how"
+     },
+     {
+      "zh": "友",
+      "py": "yǒu",
+      "en": "to be kind to (brothers); friend"
+     },
+     {
+      "zh": "兄弟",
+      "py": "xiōng dì",
+      "en": "brothers"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.22": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "check": [
+   "車：標 ㄔㄜ chē；傳統也讀 ㄐㄩ"
+  ],
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.22 · Analects 2.22",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「人而無信，",
+      "py": "rén ér wú xìn",
+      "en": "“If a person is not trustworthy,"
+     },
+     {
+      "zh": "不知其可也。",
+      "py": "bù zhī qí kě yě",
+      "en": "I do not know how he can get along."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.22 · Analects 2.22",
+    "lines": [
+     {
+      "zh": "大車無輗，",
+      "py": "dà chē wú ní",
+      "en": "If a large cart has no pin for its yoke,"
+     },
+     {
+      "zh": "小車無軏，",
+      "py": "xiǎo chē wú yuè",
+      "en": "or a small carriage has no pin for its yoke,"
+     },
+     {
+      "zh": "其何以行之哉？」",
+      "py": "qí hé yǐ xíng zhī zāi",
+      "en": "how can it be made to move?”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.22 · Analects 2.22",
+    "words": [
+     {
+      "zh": "信",
+      "py": "xìn",
+      "en": "trustworthiness"
+     },
+     {
+      "zh": "輗",
+      "py": "ní",
+      "en": "the yoke pin of a large cart"
+     },
+     {
+      "zh": "軏",
+      "py": "yuè",
+      "en": "the yoke pin of a small carriage"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.23": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.23 · Analects 2.23",
+    "speaker": {
+     "zh": "子張問：",
+     "py": "Zǐ zhāng wèn",
+     "en": "Zizhang asked,"
+    },
+    "lines": [
+     {
+      "zh": "「十世可知也？」",
+      "py": "shí shì kě zhī yě",
+      "en": "“Can we know what things will be like ten generations from now?”"
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.23 · Analects 2.23",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「殷因於夏禮，",
+      "py": "Yīn yīn yú Xià lǐ",
+      "en": "“The Yin dynasty followed the rites of the Xia;"
+     },
+     {
+      "zh": "所損益，可知也；",
+      "py": "suǒ sǔn yì kě zhī yě",
+      "en": "what it took away and added can be known."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.23 · Analects 2.23",
+    "lines": [
+     {
+      "zh": "周因於殷禮，",
+      "py": "Zhōu yīn yú Yīn lǐ",
+      "en": "The Zhou dynasty followed the rites of the Yin;"
+     },
+     {
+      "zh": "所損益，可知也。",
+      "py": "suǒ sǔn yì kě zhī yě",
+      "en": "what it took away and added can be known."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.23 · Analects 2.23",
+    "lines": [
+     {
+      "zh": "其或繼周者，",
+      "py": "qí huò jì Zhōu zhě",
+      "en": "Whoever may follow the Zhou,"
+     },
+     {
+      "zh": "雖百世，可知也。」",
+      "py": "suī bǎi shì kě zhī yě",
+      "en": "even a hundred generations from now, can be known.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.23 · Analects 2.23",
+    "words": [
+     {
+      "zh": "世",
+      "py": "shì",
+      "en": "a generation"
+     },
+     {
+      "zh": "因",
+      "py": "yīn",
+      "en": "to follow, to build on"
+     },
+     {
+      "zh": "損益",
+      "py": "sǔn yì",
+      "en": "to take away and to add"
+     }
+    ]
+   }
+  ]
+ },
+ "為政2.24": {
+  "footer": "論語 · 為政篇 | The Analects · Book Two",
+  "status": "draft",
+  "slides": [
+   {
+    "type": "content",
+    "tag": "為政 2.24 · Analects 2.24",
+    "speaker": {
+     "zh": "子曰：",
+     "py": "Zǐ yuē",
+     "en": "Confucius said,"
+    },
+    "lines": [
+     {
+      "zh": "「非其鬼而祭之，",
+      "py": "fēi qí guǐ ér jì zhī",
+      "en": "“To offer sacrifices to spirits that are not one’s own ancestors"
+     },
+     {
+      "zh": "諂也。",
+      "py": "chǎn yě",
+      "en": "is flattery."
+     }
+    ]
+   },
+   {
+    "type": "content",
+    "tag": "為政 2.24 · Analects 2.24",
+    "lines": [
+     {
+      "zh": "見義不為，",
+      "py": "jiàn yì bù wéi",
+      "en": "To see what is right and not do it"
+     },
+     {
+      "zh": "無勇也。」",
+      "py": "wú yǒng yě",
+      "en": "is a lack of courage.”"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "tag": "為政 2.24 · Analects 2.24",
+    "words": [
+     {
+      "zh": "諂",
+      "py": "chǎn",
+      "en": "to flatter"
+     },
+     {
+      "zh": "義",
+      "py": "yì",
+      "en": "what is right"
+     },
+     {
+      "zh": "勇",
+      "py": "yǒng",
+      "en": "courage"
      }
     ]
    }

@@ -1,0 +1,52 @@
+# 論語．為政 2.21（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.21 · Analects 2.21"
+    speaker: { zh: "或謂孔子曰：", py: "Huò wèi Kǒng zǐ yuē", en: "Someone said to Confucius," }
+    lines:
+      - zh: "「子奚不為政？」"
+        py: "zǐ xī bù wéi zhèng"
+        en: "“Sir, why do you not take part in government?”"
+
+  - type: content
+    tag: "為政 2.21 · Analects 2.21"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「書云："
+        py: "shū yún"
+        en: "“The Book of History says,"
+      - zh: "『孝乎惟孝，"
+        py: "xiào hū wéi xiào"
+        en: "‘Be filial, simply be filial,"
+
+  - type: content
+    tag: "為政 2.21 · Analects 2.21"
+    lines:
+      - zh: "友于兄弟，"
+        py: "yǒu yú xiōng dì"
+        en: "and be kind to your brothers;"
+      - zh: "施於有政。』"
+        py: "shī yú yǒu zhèng"
+        en: "let this influence reach the government.’"
+
+  - type: content
+    tag: "為政 2.21 · Analects 2.21"
+    lines:
+      - zh: "是亦為政，"
+        py: "shì yì wéi zhèng"
+        en: "This, too, is taking part in government."
+      - zh: "奚其為為政？」"
+        py: "xī qí wéi wéi zhèng"
+        en: "Why must one hold office to take part in government?”"
+
+  - type: vocab
+    tag: "為政 2.21 · Analects 2.21"
+    words:
+      - { zh: "奚", py: "xī", en: "why, how" }
+      - { zh: "友", py: "yǒu", en: "to be kind to (brothers); friend" }
+      - { zh: "兄弟", py: "xiōng dì", en: "brothers" }

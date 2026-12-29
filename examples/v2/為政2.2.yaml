@@ -1,0 +1,31 @@
+# 論語．為政 2.2（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.2 · Analects 2.2"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「詩三百，"
+        py: "shī sān bǎi"
+        en: "“The Book of Poetry has three hundred poems,"
+      - zh: "[一:2]言以蔽之，"
+        py: "yì yán yǐ bì zhī"
+        en: "but one phrase can sum them all up:"
+
+  - type: content
+    tag: "為政 2.2 · Analects 2.2"
+    lines:
+      - zh: "曰：『思無邪。』」"
+        py: "yuē sī wú xié"
+        en: "‘Let there be no wrong in your thoughts.’”"
+
+  - type: vocab
+    tag: "為政 2.2 · Analects 2.2"
+    words:
+      - { zh: "詩", py: "shī", en: "poetry; the Book of Poetry" }
+      - { zh: "蔽", py: "bì", en: "to cover; to sum up" }
+      - { zh: "邪", py: "xié", en: "wrong, improper" }

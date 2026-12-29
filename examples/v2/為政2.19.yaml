@@ -1,0 +1,42 @@
+# 論語．為政 2.19（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.19 · Analects 2.19"
+    speaker: { zh: "哀公問曰：", py: "Āi gōng wèn yuē", en: "Duke Ai asked," }
+    lines:
+      - zh: "「何為則民服？」"
+        py: "hé wéi zé mín fú"
+        en: "“What should I do so that the people will obey?”"
+
+  - type: content
+    tag: "為政 2.19 · Analects 2.19"
+    speaker: { zh: "孔子對曰：", py: "Kǒng zǐ duì yuē", en: "Confucius replied," }
+    lines:
+      - zh: "「舉直錯諸枉，"
+        py: "jǔ zhí cuò zhū wǎng"
+        en: "“Raise the upright and place them above the crooked,"
+      - zh: "則民服；"
+        py: "zé mín fú"
+        en: "and the people will obey."
+
+  - type: content
+    tag: "為政 2.19 · Analects 2.19"
+    lines:
+      - zh: "舉枉錯諸直，"
+        py: "jǔ wǎng cuò zhū zhí"
+        en: "Raise the crooked and place them above the upright,"
+      - zh: "則民不服。」"
+        py: "zé mín bù fú"
+        en: "and the people will not obey.”"
+
+  - type: vocab
+    tag: "為政 2.19 · Analects 2.19"
+    words:
+      - { zh: "服", py: "fú", en: "to obey" }
+      - { zh: "直", py: "zhí", en: "straight; upright" }
+      - { zh: "枉", py: "wǎng", en: "bent; crooked" }

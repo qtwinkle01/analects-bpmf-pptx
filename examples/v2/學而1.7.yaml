@@ -39,6 +39,6 @@ slides:
   - type: vocab
     tag: "學而 1.7 · Analects 1.7"
     words:
-      - { zh: "易", py: "yì", en: "to justify ourselves" }
+      - { zh: "易", py: "yì", en: "to make light of" }
       - { zh: "父母", py: "fù mǔ", en: "parents" }
       - { zh: "力", py: "lì", en: "strength, effort" }

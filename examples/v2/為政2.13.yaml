@@ -1,0 +1,24 @@
+# 論語．為政 2.13（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.13 · Analects 2.13"
+    speaker: { zh: "子貢問君子。子曰：", py: "Zǐ gòng wèn jūn zǐ Zǐ yuē", en: "Zigong asked about the gentleman. Confucius said," }
+    lines:
+      - zh: "「先行其言，"
+        py: "xiān xíng qí yán"
+        en: "“He first practices what he wants to say,"
+      - zh: "而後從之。」"
+        py: "ér hòu cóng zhī"
+        en: "and only then says it.”"
+
+  - type: vocab
+    tag: "為政 2.13 · Analects 2.13"
+    words:
+      - { zh: "先", py: "xiān", en: "first" }
+      - { zh: "行", py: "xíng", en: "to do, to practice" }
+      - { zh: "從", py: "cóng", en: "to follow" }

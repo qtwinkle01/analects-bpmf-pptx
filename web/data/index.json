@@ -137,7 +137,31 @@
   "學而1.13",
   "學而1.14",
   "學而1.15",
-  "學而1.16"
+  "學而1.16",
+  "為政2.1",
+  "為政2.2",
+  "為政2.3",
+  "為政2.4",
+  "為政2.5",
+  "為政2.6",
+  "為政2.7",
+  "為政2.8",
+  "為政2.9",
+  "為政2.10",
+  "為政2.11",
+  "為政2.12",
+  "為政2.13",
+  "為政2.14",
+  "為政2.15",
+  "為政2.16",
+  "為政2.17",
+  "為政2.18",
+  "為政2.19",
+  "為政2.20",
+  "為政2.21",
+  "為政2.22",
+  "為政2.23",
+  "為政2.24"
  ],
  "meta": {
   "學而1.1": {
@@ -145,21 +169,21 @@
    "ch": 1,
    "status": "reviewed",
    "first_zh": "子曰：「學而時習之，",
-   "first_en": "The Master said, “To learn and constantly practice what is learned —"
+   "first_en": "Confucius said, “To learn and constantly practice what is learned —"
   },
   "學而1.2": {
    "book": 1,
    "ch": 2,
    "status": "reviewed",
    "first_zh": "有子曰：「其為人也孝弟，",
-   "first_en": "The philosopher You said, “Those who are filial and respect their elders,"
+   "first_en": "Youzi said, “Those who are filial and respect their elders,"
   },
   "學而1.3": {
    "book": 1,
    "ch": 3,
    "status": "reviewed",
    "first_zh": "子曰：「巧言令色，",
-   "first_en": "The Master said, “Fine words and an insinuating appearance"
+   "first_en": "Confucius said, “Fine words and an insinuating appearance"
   },
   "學而1.4": {
    "book": 1,
@@ -215,7 +239,7 @@
    "ch": 11,
    "status": "draft",
    "first_zh": "子曰：「父在，觀其志；",
-   "first_en": "Confucius said, “When the father is alive, observe his intentions;"
+   "first_en": "Confucius said, “While a man’s father is alive, observe the son’s intentions;"
   },
   "學而1.12": {
    "book": 1,
@@ -251,6 +275,174 @@
    "status": "draft",
    "first_zh": "子曰：「不患人之不己知，",
    "first_en": "Confucius said, “I am not worried about others not knowing me;"
+  },
+  "為政2.1": {
+   "book": 2,
+   "ch": 1,
+   "status": "draft",
+   "first_zh": "子曰：「為政以德，",
+   "first_en": "Confucius said, “One who governs by virtue"
+  },
+  "為政2.2": {
+   "book": 2,
+   "ch": 2,
+   "status": "draft",
+   "first_zh": "子曰：「詩三百，",
+   "first_en": "Confucius said, “The Book of Poetry has three hundred poems,"
+  },
+  "為政2.3": {
+   "book": 2,
+   "ch": 3,
+   "status": "draft",
+   "first_zh": "子曰：「道之以政，",
+   "first_en": "Confucius said, “Lead the people with government orders"
+  },
+  "為政2.4": {
+   "book": 2,
+   "ch": 4,
+   "status": "draft",
+   "first_zh": "子曰：「吾十有五而志于學，",
+   "first_en": "Confucius said, “At fifteen, I set my heart on learning."
+  },
+  "為政2.5": {
+   "book": 2,
+   "ch": 5,
+   "status": "draft",
+   "first_zh": "孟懿子問孝。子曰：「無違。」",
+   "first_en": "Meng Yizi asked about filial piety. Confucius said, “Never go against it.”"
+  },
+  "為政2.6": {
+   "book": 2,
+   "ch": 6,
+   "status": "draft",
+   "first_zh": "孟武伯問孝。子曰：「父母唯其疾之憂。」",
+   "first_en": "Meng Wubo asked about filial piety. Confucius said, “Parents worry above all that their children may fall ill.”"
+  },
+  "為政2.7": {
+   "book": 2,
+   "ch": 7,
+   "status": "draft",
+   "first_zh": "子游問孝。子曰：「今之孝者，",
+   "first_en": "Ziyou asked about filial piety. Confucius said, “Those who are called filial today"
+  },
+  "為政2.8": {
+   "book": 2,
+   "ch": 8,
+   "status": "draft",
+   "first_zh": "子夏問孝。子曰：「色難。",
+   "first_en": "Zixia asked about filial piety. Confucius said, “The hard part is keeping a kind expression on one’s face."
+  },
+  "為政2.9": {
+   "book": 2,
+   "ch": 9,
+   "status": "draft",
+   "first_zh": "子曰：「吾與回言終日，",
+   "first_en": "Confucius said, “I talked with Yan Hui all day long,"
+  },
+  "為政2.10": {
+   "book": 2,
+   "ch": 10,
+   "status": "draft",
+   "first_zh": "子曰：「視其所以，",
+   "first_en": "Confucius said, “Look at what a person does;"
+  },
+  "為政2.11": {
+   "book": 2,
+   "ch": 11,
+   "status": "draft",
+   "first_zh": "子曰：「溫故而知新，",
+   "first_en": "Confucius said, “One who reviews the old and learns something new from it"
+  },
+  "為政2.12": {
+   "book": 2,
+   "ch": 12,
+   "status": "draft",
+   "first_zh": "子曰：「君子不器。」",
+   "first_en": "Confucius said, “A gentleman is not a tool made for only one use.”"
+  },
+  "為政2.13": {
+   "book": 2,
+   "ch": 13,
+   "status": "draft",
+   "first_zh": "子貢問君子。子曰：「先行其言，",
+   "first_en": "Zigong asked about the gentleman. Confucius said, “He first practices what he wants to say,"
+  },
+  "為政2.14": {
+   "book": 2,
+   "ch": 14,
+   "status": "draft",
+   "first_zh": "子曰：「君子周而不比，",
+   "first_en": "Confucius said, “A gentleman cares for everyone and does not form cliques;"
+  },
+  "為政2.15": {
+   "book": 2,
+   "ch": 15,
+   "status": "draft",
+   "first_zh": "子曰：「學而不思則罔，",
+   "first_en": "Confucius said, “Learning without thinking leads to confusion;"
+  },
+  "為政2.16": {
+   "book": 2,
+   "ch": 16,
+   "status": "draft",
+   "first_zh": "子曰：「攻乎異端，",
+   "first_en": "Confucius said, “To devote oneself to wrong teachings"
+  },
+  "為政2.17": {
+   "book": 2,
+   "ch": 17,
+   "status": "draft",
+   "first_zh": "子曰：「由！",
+   "first_en": "Confucius said, “You (Zilu)!"
+  },
+  "為政2.18": {
+   "book": 2,
+   "ch": 18,
+   "status": "draft",
+   "first_zh": "子張學干祿。子曰：「多聞闕疑，",
+   "first_en": "Zizhang wanted to learn how to seek an official post. Confucius said, “Listen much, and set aside what you doubt;"
+  },
+  "為政2.19": {
+   "book": 2,
+   "ch": 19,
+   "status": "draft",
+   "first_zh": "哀公問曰：「何為則民服？」",
+   "first_en": "Duke Ai asked, “What should I do so that the people will obey?”"
+  },
+  "為政2.20": {
+   "book": 2,
+   "ch": 20,
+   "status": "draft",
+   "first_zh": "季康子問：「使民敬、忠以勸，",
+   "first_en": "Ji Kangzi asked, “To make the people respectful, loyal, and eager to do good,"
+  },
+  "為政2.21": {
+   "book": 2,
+   "ch": 21,
+   "status": "draft",
+   "first_zh": "或謂孔子曰：「子奚不為政？」",
+   "first_en": "Someone said to Confucius, “Sir, why do you not take part in government?”"
+  },
+  "為政2.22": {
+   "book": 2,
+   "ch": 22,
+   "status": "draft",
+   "first_zh": "子曰：「人而無信，",
+   "first_en": "Confucius said, “If a person is not trustworthy,"
+  },
+  "為政2.23": {
+   "book": 2,
+   "ch": 23,
+   "status": "draft",
+   "first_zh": "子張問：「十世可知也？」",
+   "first_en": "Zizhang asked, “Can we know what things will be like ten generations from now?”"
+  },
+  "為政2.24": {
+   "book": 2,
+   "ch": 24,
+   "status": "draft",
+   "first_zh": "子曰：「非其鬼而祭之，",
+   "first_en": "Confucius said, “To offer sacrifices to spirits that are not one’s own ancestors"
   }
  }
 }

@@ -1,0 +1,37 @@
+# 論語．為政 2.9（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+
+slides:
+  - type: content
+    tag: "為政 2.9 · Analects 2.9"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「吾與回言終日，"
+        py: "wú yǔ Huí yán zhōng rì"
+        en: "“I talked with Yan Hui all day long,"
+      - zh: "不違，如愚。"
+        py: "bù wéi rú yú"
+        en: "and he never disagreed, as if he were slow."
+
+  - type: content
+    tag: "為政 2.9 · Analects 2.9"
+    lines:
+      - zh: "退而[省:1]其私，"
+        py: "tuì ér xǐng qí sī"
+        en: "But when I observed how he lived on his own,"
+      - zh: "亦足以發，"
+        py: "yì zú yǐ fā"
+        en: "he was able to put what I taught into practice."
+      - zh: "回也不愚。」"
+        py: "Huí yě bù yú"
+        en: "Hui is not slow at all!”"
+
+  - type: vocab
+    tag: "為政 2.9 · Analects 2.9"
+    words:
+      - { zh: "終日", py: "zhōng rì", en: "all day long" }
+      - { zh: "愚", py: "yú", en: "foolish, slow" }
+      - { zh: "退", py: "tuì", en: "to withdraw, to leave" }

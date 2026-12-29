@@ -1,0 +1,49 @@
+# 論語．為政 2.4（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "踰：底本作「逾」，這裡用通行本的「踰」"
+
+slides:
+  - type: content
+    tag: "為政 2.4 · Analects 2.4"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「吾十[有:1]五而志于學，"
+        py: "wú shí yòu wǔ ér zhì yú xué"
+        en: "“At fifteen, I set my heart on learning."
+      - zh: "三十而立，"
+        py: "sān shí ér lì"
+        en: "At thirty, I stood firm."
+
+  - type: content
+    tag: "為政 2.4 · Analects 2.4"
+    lines:
+      - zh: "四十而[不:1]惑，"
+        py: "sì shí ér bú huò"
+        en: "At forty, I had no more doubts."
+      - zh: "五十而知天命，"
+        py: "wǔ shí ér zhī tiān mìng"
+        en: "At fifty, I understood the will of Heaven."
+
+  - type: content
+    tag: "為政 2.4 · Analects 2.4"
+    lines:
+      - zh: "六十而耳順，"
+        py: "liù shí ér ěr shùn"
+        en: "At sixty, I could hear any words with an open mind."
+      - zh: "七十而從心所欲，"
+        py: "qī shí ér cóng xīn suǒ yù"
+        en: "At seventy, I could follow whatever my heart desired"
+      - zh: "不踰矩。」"
+        py: "bù yú jǔ"
+        en: "without going beyond what is right.”"
+
+  - type: vocab
+    tag: "為政 2.4 · Analects 2.4"
+    words:
+      - { zh: "立", py: "lì", en: "to stand firm" }
+      - { zh: "惑", py: "huò", en: "to be in doubt" }
+      - { zh: "天命", py: "tiān mìng", en: "the will of Heaven" }

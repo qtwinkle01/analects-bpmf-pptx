@@ -1,0 +1,36 @@
+# 論語．為政 2.1（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "共：依朱注通「拱」，標 ㄍㄨㄥˇ gǒng；也有人讀 ㄍㄨㄥˋ"
+
+slides:
+  - type: content
+    tag: "為政 2.1 · Analects 2.1"
+    speaker: { zh: "子曰：", py: "Zǐ yuē", en: "Confucius said," }
+    lines:
+      - zh: "「為政以德，"
+        py: "wéi zhèng yǐ dé"
+        en: "“One who governs by virtue"
+      - zh: "譬如北辰，"
+        py: "pì rú běi chén"
+        en: "may be compared to the North Star:"
+
+  - type: content
+    tag: "為政 2.1 · Analects 2.1"
+    lines:
+      - zh: "居其所"
+        py: "jū qí suǒ"
+        en: "it stays in its place,"
+      - zh: "而眾星[共|ㄍㄨㄥˇ]之。」"
+        py: "ér zhòng xīng gǒng zhī"
+        en: "and all the other stars turn around it in respect.”"
+
+  - type: vocab
+    tag: "為政 2.1 · Analects 2.1"
+    words:
+      - { zh: "為政", py: "wéi zhèng", en: "to govern" }
+      - { zh: "德", py: "dé", en: "virtue" }
+      - { zh: "北辰", py: "běi chén", en: "the North Star" }

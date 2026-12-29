@@ -1,0 +1,56 @@
+# 論語．為政 2.18（教學簡報 v2 格式）
+# 破音字語法：[字:1]=第2讀音、[字:2]=第3讀音、[字|ㄩㄝˋ]=手動合成注音
+
+footer: "論語 · 為政篇 | The Analects · Book Two"
+status: draft
+check:
+  - "行寡悔：標 ㄒㄧㄥˊ，與學而 1.11「觀其行」一致；朱注讀去聲 ㄒㄧㄥˋ"
+
+slides:
+  - type: content
+    tag: "為政 2.18 · Analects 2.18"
+    speaker: { zh: "子張學干祿。子曰：", py: "Zǐ zhāng xué gān lù Zǐ yuē", en: "Zizhang wanted to learn how to seek an official post. Confucius said," }
+    lines:
+      - zh: "「多聞闕疑，"
+        py: "duō wén quē yí"
+        en: "“Listen much, and set aside what you doubt;"
+
+  - type: content
+    tag: "為政 2.18 · Analects 2.18"
+    lines:
+      - zh: "慎言其餘，"
+        py: "shèn yán qí yú"
+        en: "speak carefully about the rest,"
+      - zh: "則寡尤；"
+        py: "zé guǎ yóu"
+        en: "and you will make few mistakes."
+
+  - type: content
+    tag: "為政 2.18 · Analects 2.18"
+    lines:
+      - zh: "多見闕殆，"
+        py: "duō jiàn quē dài"
+        en: "See much, and set aside what you are unsure of;"
+      - zh: "慎行其餘，"
+        py: "shèn xíng qí yú"
+        en: "act carefully on the rest,"
+      - zh: "則寡悔。"
+        py: "zé guǎ huǐ"
+        en: "and you will have few regrets."
+
+  - type: content
+    tag: "為政 2.18 · Analects 2.18"
+    lines:
+      - zh: "言寡尤，行寡悔，"
+        py: "yán guǎ yóu xíng guǎ huǐ"
+        en: "With few mistakes in speech and few regrets in action,"
+      - zh: "祿在其中矣。」"
+        py: "lù zài qí zhōng yǐ"
+        en: "an official post will come of itself.”"
+
+  - type: vocab
+    tag: "為政 2.18 · Analects 2.18"
+    words:
+      - { zh: "祿", py: "lù", en: "an official’s salary" }
+      - { zh: "尤", py: "yóu", en: "a fault, a mistake" }
+      - { zh: "悔", py: "huǐ", en: "regret" }
